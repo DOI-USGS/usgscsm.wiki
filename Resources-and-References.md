@@ -57,7 +57,7 @@ CSM 3.0.1 API Doxygen - file:///work/projects/isis/latest/Pinhole/html/index.htm
 # CSM Working Example
 
 If you want to checkout an MDIS-NAC framing camera you can (tested on OSX, Ubuntu, and Fedora):
-* conda env create usgs-astrogeology/usgscam  # Create a conda env
+* conda install -c usgs-astrogeology usgscam  # Create a conda env
 * source activate usgscamera  # Activate the env
 * git clone https://github.com/USGS-Astrogeology/CSM-SET  # Pull our example sensor exploitation tool
 * cd CSM-SET
