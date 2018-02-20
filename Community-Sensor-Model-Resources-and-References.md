@@ -9,6 +9,8 @@ Astro has several Github sites too for the various parts.
 
 ## Online Resources
 
+Short Astro [abstract](https://www.dropbox.com/s/4il9tf39ua6h8vm/Hare_CSM_SPICE_sandbox_PSIDA_2018_v3.doc?dl=0) from PSIDA
+
 [CSM 3.0.1 TRD API](http://gwg.nga.mil/documents/csmwg/documents/CSM_TRD_Appendix_C_API_Version_3.0__15_November_2010.pdf) - Technical Requirements Document for CSM3.0.1 API.
 
 [CSM 3.0.2 Documents](https://nsgreg.nga.mil/doc/view?i=1820) - then click "URL to Access or Acquire" and download the ZIP.
