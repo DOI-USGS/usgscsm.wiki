@@ -17,6 +17,8 @@ Short Astro [abstract](https://www.dropbox.com/s/4il9tf39ua6h8vm/Hare_CSM_SPICE_
 
 [CSM presentation](http://asprspotomac.org/2013MeetingDinnerTheissKeynote.pdf) from the CSM working-group
 
+NGA [Frame Sensor Model Metadata Profile](http://www.gwg.nga.mil/documents/csmwg/documents/Frame_Formulation_Paper_Version_2.1_July2011.pdf)
+
 [NAIF MDIS ik](https://naif.jpl.nasa.gov/pub/naif/pds/data/mess-e_v_h-spice-6-v1.0/messsp_1000/data/ik/msgr_mdis_v160.ti) - NAIF instrument kernel for MDIS.
 
 [Paper about MDIS](http://www.lpi.usra.edu/meetings/mercury01/pdf/8041.pdf)
