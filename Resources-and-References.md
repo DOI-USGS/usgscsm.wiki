@@ -6,7 +6,7 @@ Astro has several Github sites too for the various parts.
 * [this site](https://github.com/USGS-Astrogeology/CSM-CameraModel)
 * [CSM wrapped in Python](https://github.com/USGS-Astrogeology/CSM-CyCSM)
 * [SPICE for CSM](https://github.com/USGS-Astrogeology/CSM-SpiceISD)
-
+* [old camera-mode repo wiki](https://github.com/USGS-Astrogeology/camera_model/wiki)
 ## Online Resources
 
 Short Astro [abstract](https://www.dropbox.com/s/4il9tf39ua6h8vm/Hare_CSM_SPICE_sandbox_PSIDA_2018_v3.doc?dl=0) from PSIDA
