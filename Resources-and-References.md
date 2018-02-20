@@ -11,7 +11,7 @@ Astro has several Github sites too for the various parts.
 
 Short Astro [abstract](https://www.dropbox.com/s/4il9tf39ua6h8vm/Hare_CSM_SPICE_sandbox_PSIDA_2018_v3.doc?dl=0) from PSIDA
 
-Short Astro [presentation 2017](https://www.dropbox.com/s/15rzy9re6w4qmza/Hare_GXP_CameraSensorModels.pptx?dl=0)
+Short Astro [presentation 2017](https://www.dropbox.com/s/15rzy9re6w4qmza/Hare_GXP_CameraSensorModels.pptx?dl=0) , [internal](https://docs.google.com/presentation/d/1vM2PwIenaaRWkbxiUoQi1lCowvgytqkqt7NhO094fHo/edit?ts=5a8c3c07#slide=id.p)
 
 [CSM 3.0.1 TRD API](http://gwg.nga.mil/documents/csmwg/documents/CSM_TRD_Appendix_C_API_Version_3.0__15_November_2010.pdf) - Technical Requirements Document for CSM3.0.1 API.
 
