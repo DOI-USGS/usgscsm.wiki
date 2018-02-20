@@ -29,12 +29,11 @@ http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.308.1626&rep=rep1&type=
 
 ## Related
 
-(BAE RSM)[http://www.asprs.org/a/publications/proceedings/portland08/0017.pdf] Replacement Sensor Model (RSM) is a generic sensor model...
+[BAE RSM](http://www.asprs.org/a/publications/proceedings/portland08/0017.pdf) Replacement Sensor Model (RSM) is a generic sensor model...
 
 ## Local (Developer) Resources
 
 CSM 3.0.1 API Doxygen - file:///work/projects/isis/latest/Pinhole/html/index.html
-
 
 # Definitions
 
@@ -58,7 +57,7 @@ If you want to checkout an MDIS-NAC framing camera you can (tested on OSX, Ubunt
 * cd CSM-SET
 * jupyter notebook
 * Inside of the notebooks director, is canned data file and associated notebook: "Creating a Camera Model Object"  This should just work.
-broad overview example for [MDIS CSM](https://github.com/USGS-Astrogeology/CSM-SET/blob/master/notebooks/Creating%20a%20Camera%20Model%20Object.ipynb)
+Here is the rendered overview example for [MDIS CSM](https://github.com/USGS-Astrogeology/CSM-SET/blob/master/notebooks/Creating%20a%20Camera%20Model%20Object.ipynb)
 
 ## csm::Error::UNSUPPORTED_FUNCTION
 
