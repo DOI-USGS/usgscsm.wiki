@@ -8,7 +8,7 @@ This can be a page for any definitions, acronyms, etc.
 
 [CSM 3.0.2 Documents](https://nsgreg.nga.mil/doc/view?i=1820) - then click "URL to Access or Acquire" and download the ZIP.
 
-[CSM presentation from the CSM working-group](http://asprspotomac.org/2013MeetingDinnerTheissKeynote.pdf)
+[CSM presentation](http://asprspotomac.org/2013MeetingDinnerTheissKeynote.pdf) from the CSM working-group
 
 [NAIF MDIS ik](https://naif.jpl.nasa.gov/pub/naif/pds/data/mess-e_v_h-spice-6-v1.0/messsp_1000/data/ik/msgr_mdis_v160.ti) - NAIF instrument kernel for MDIS.
 
@@ -21,6 +21,10 @@ _Introduction to Modern Photogrammetry_ by Edward M. Mikhail, James S. Bethel, J
 
 Utility of Viking Orbiter Images and Products for Mars Mapping
 http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.308.1626&rep=rep1&type=pdf
+
+## Related
+
+(BAE RSM)[http://www.asprs.org/a/publications/proceedings/portland08/0017.pdf] Replacement Sensor Model (RSM) is a generic sensor model...
 
 ## Local (Developer) Resources
 
@@ -40,9 +44,16 @@ CSM 3.0.1 API Doxygen - file:///work/projects/isis/latest/Pinhole/html/index.htm
 **TRD**: technical requirements document
 
 
-# CSM Tips
+# CSM Working Example
 
-broad overview example for MDIS CSM: https://github.com/USGS-Astrogeology/CSM-SET/blob/master/notebooks/Creating%20a%20Camera%20Model%20Object.ipynb
+If you want to checkout an MDIS-NAC framing camera you can (tested on OSX, Ubuntu, and Fedora):
+* conda env create usgs-astrogeology/usgscam  # Create a conda env
+* source activate usgscamera  # Activate the env
+* git clone https://github.com/USGS-Astrogeology/CSM-SET  # Pull our example sensor exploitation tool
+* cd CSM-SET
+* jupyter notebook
+* Inside of the notebooks director, is canned data file and associated notebook: "Creating a Camera Model Object"  This should just work.
+broad overview example for [MDIS CSM](https://github.com/USGS-Astrogeology/CSM-SET/blob/master/notebooks/Creating%20a%20Camera%20Model%20Object.ipynb)
 
 Astro has several Github sites too for the various parts.
 [this site](https://github.com/USGS-Astrogeology/CSM-CameraModel)
