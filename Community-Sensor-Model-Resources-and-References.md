@@ -2,6 +2,11 @@
 
 This can be a page for any definitions, acronyms, etc.
 
+Astro has several Github sites too for the various parts.
+* [this site](https://github.com/USGS-Astrogeology/CSM-CameraModel)
+* [CSM wrapped in Python](https://github.com/USGS-Astrogeology/CSM-CyCSM)
+* [SPICE for CSM](https://github.com/USGS-Astrogeology/CSM-SpiceISD)
+
 ## Online Resources
 
 [CSM 3.0.1 TRD API](http://gwg.nga.mil/documents/csmwg/documents/CSM_TRD_Appendix_C_API_Version_3.0__15_November_2010.pdf) - Technical Requirements Document for CSM3.0.1 API.
@@ -54,11 +59,6 @@ If you want to checkout an MDIS-NAC framing camera you can (tested on OSX, Ubunt
 * jupyter notebook
 * Inside of the notebooks director, is canned data file and associated notebook: "Creating a Camera Model Object"  This should just work.
 broad overview example for [MDIS CSM](https://github.com/USGS-Astrogeology/CSM-SET/blob/master/notebooks/Creating%20a%20Camera%20Model%20Object.ipynb)
-
-Astro has several Github sites too for the various parts.
-[this site](https://github.com/USGS-Astrogeology/CSM-CameraModel)
-[CSM wrapped in Python](https://github.com/USGS-Astrogeology/CSM-CyCSM)
-[SPICE for CSM](https://github.com/USGS-Astrogeology/CSM-SpiceISD)
 
 ## csm::Error::UNSUPPORTED_FUNCTION
 
