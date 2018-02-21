@@ -22,7 +22,7 @@ Below is Python code which implements the same method (except that it is hopeful
 def weight(x,j):
     n = len(x)
     xj=x[j]
-    w=1;
+    w=1
     a = [k for k in range(n) if k!=j]
     for i in a:
         w=w*(xj-x[i])
@@ -61,8 +61,7 @@ x0=9.5;
 
 y0=lagrange(x0,x,y,w)
 
-print y0
-`
+print y0`
 
 
 
