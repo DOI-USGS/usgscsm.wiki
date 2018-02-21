@@ -8,7 +8,7 @@ The L_j(t) functions are polynomials in their own right (called the fundamental 
 
 L_j(t) = \prod_{j\neq i}\frac{t - t_j}{t_i - t_j}
 
-Consider a specific example where t_i=[1,2,3,4], y_i =[2,4,6,8] (y = 2t):
+Consider a specific example where t=[1,2,3,4], y =[2,4,6,8] (y = 2t):
 In lagrangeInterp(....) this corresponds to the order=4 case.  Just focus on the numbers
 in the denominator and based upon the vector x that are hard-coded within the function:
 
