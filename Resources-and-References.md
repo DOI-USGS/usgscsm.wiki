@@ -5,7 +5,8 @@ This can be a page for any definitions, acronyms, etc.
 Astro has several Github sites too for the various parts.
 * [this site](https://github.com/USGS-Astrogeology/CSM-CameraModel)
 * [CSM wrapped in Python](https://github.com/USGS-Astrogeology/CSM-CyCSM)
-* [SPICE for CSM](https://github.com/USGS-Astrogeology/CSM-SpiceISD)
+* [Restful-Spice for CSM](https://github.com/USGS-Astrogeology/Restful-Spice)
+* [old SPICE for CSM](https://github.com/USGS-Astrogeology/CSM-SpiceISD)
 * [old camera-mode repo wiki](https://github.com/USGS-Astrogeology/camera_model/wiki)
 ## Online Resources
 
