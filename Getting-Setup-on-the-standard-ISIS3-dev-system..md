@@ -34,3 +34,7 @@ produces no output for you like it did for me.
 5. `conda install pytest`
 
 At this point, I can open `python` and `import usgscam` without problems and run `pytest tests`. The above solution was very much a 'force it to work' solution and not intended to be the correct way to install this.
+
+6. `conda install jupyter`
+
+Now, running `jupyter notebook` will allow you to play with the notebooks in `CSM-SET`
