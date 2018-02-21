@@ -20,7 +20,8 @@ make -f Makefile.linux64 all install clean INSTDIR=/scratch/csm
 
 3. build cycsm using the locally build libcsm
 cd into your checkout of CSM-CyCSM
-update the `setup.py` to include the appropriate paths for your locally built libcsm. My example: https://github.com/kberryUSGS/CSM-CyCSM/commit/db9b932daff3b3cf9eabb3fd74ba73e7573fd63f
+update the `setup.py` to include the appropriate paths for your locally built libcsm. My example: 
+https://github.com/kberryUSGS/CSM-CyCSM/commit/259bc400656e4df3afebd28a03d75ce46ebe8e91
 
 Then run `python setup.py install`
 
