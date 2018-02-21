@@ -29,3 +29,6 @@ Then, hopefully `python -c "import usgscam"`
 produces no output for you like it did for me.
 
 At this point, I can open `python` and `import usgscam` without problems, but I can't run pytest. Also, Tyler tested this and had the same errors as before so... please edit / update this doc as needed.
+
+Grab bag of possible solutions:
+`export LD_LIBRARY_PATH = /scratch/csm/lib/` (or the libcsm install dir)? 
