@@ -25,7 +25,8 @@ https://github.com/kberryUSGS/CSM-CyCSM/commit/259bc400656e4df3afebd28a03d75ce46
 
 Then run `python setup.py install`
 
-4. update setup.py for CSM-CameraModel for your locally built libcsm. My example: https://github.com/kberryUSGS/CSM-CameraModel/commit/936b287c3c6186f0df1af679860614fd4c713726
+4. update setup.py for CSM-CameraModel for your locally built libcsm. My example: 
+https://github.com/USGS-Astrogeology/CSM-CameraModel/compare/master...kberryUSGS:isis3-dev
 Then, run  `python setup.py develop` again in CSM-CameraModel
 Then, hopefully `python -c "import usgscam"`
 produces no output for you like it did for me.
