@@ -17,51 +17,51 @@ L_3(t) = \frac{numer(t)}{(4-1)*(4-2)*(4-3)} = \frac{num(t)}{6}<br>
 
 Below is Python code which implements the same method (except that it is hopefully easier to understand):
 
-`import numpy as np
+``import numpy as np`
 
-def weight(x,j):
-    n = len(x)
-    xj=x[j]
-    w=1
-    a = [k for k in range(n) if k!=j]
-    for i in a:
-        w=w*(xj-x[i])
-    print('j=%d'% j)
-    print(w)
-    if (abs(w) < 0.00000000000000001):
-        return 0;
-    else:
-        return (1.0/w)
+`def weight(x,j):`
+    `n = len(x)`
+    `xj=x[j]`
+    `w=1`
+    `a = [k for k in range(n) if k!=j]`
+    `for i in a:`
+        `w=w*(xj-x[i])`
+    `print('j=%d'% j)`
+    `print(w)`
+    `if (abs(w) < 0.00000000000000001):`
+        `return 0;`
+    `else:`
+        `return (1.0/w)`
 
-def compute_weights(x):
-    n = len(x)
-    weights=[]
-    for i in range(n):
-        weights.append(weight(x,i))
-    return weights
+`def compute_weights(x):`
+    `n = len(x)`
+    `weights=[]`
+    `for i in range(n):`
+        `weights.append(weight(x,i))`
+    `return weights`
 
-def lagrange(xi,x,y,w):
-    n = len(w)
-    lx=1
-    wx=[]
-    for i in range(n):
-        s=xi-x[i]
-        lx=lx*s
-        wx.append((w[i]/s)*y[i])
+`def lagrange(xi,x,y,w):`
+    `n = len(w)`
+    `lx=1`
+    `wx=[]`
+    `for i in range(n):`
+        `s=xi-x[i]`
+        `lx=lx*s`
+        `wx.append((w[i]/s)*y[i])`
 
-    return lx*sum(wx)
+    `return lx*sum(wx)`
 
-y=[1,4,9,16,25,36,49,64]
-x=[1,2,3,4,5,6,7,8]
+`y=[1,4,9,16,25,36,49,64]`
+`x=[1,2,3,4,5,6,7,8]`
 
-w=compute_weights(x)
+`w=compute_weights(x)`
 
-#Test
-x0=9.5;
+`#Test`
+`x0=9.5;`
 
-y0=lagrange(x0,x,y,w)
+`y0=lagrange(x0,x,y,w)`
 
-print y0`
+`print y0``
 
 
 
