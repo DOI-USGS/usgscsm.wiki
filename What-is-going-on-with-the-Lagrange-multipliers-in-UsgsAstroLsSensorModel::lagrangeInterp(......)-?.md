@@ -1,6 +1,8 @@
-Given a set of points (x_i, y_i), Lagrangian interpolation computes a polynomial which attempts to approximate the function y(x):
+Sorry for the Latex code.  Jesse says that jupyter has a Latex interpreter, so I'm going to throw this page into a notebook.  
 
-y(x) \approx L(x) = \sum_{j=0}^k y_j*L_j
+Given a set of points (t_i, y_i), Lagrangian interpolation computes a polynomial which attempts to approximate the function y(t):
+
+y(t) \approx L(t) = \sum_{j=0}^k y_j*L_j(t)
 
 The L_j(t) functions are polynomials in their own right (called the fundamental polynomials), and expressed by the product formula:
 
@@ -17,12 +19,14 @@ L_3(t) = \frac{numer(t)}{(4-1)*(4-2)*(4-3)} = \frac{num(t)}{6}<br>
 
 Below is Python code which implements the same method (except that it is hopefully easier to understand):
 
-``import numpy as np`
+***
+
+`import numpy as np`
 
 `def weight(x,j):`
     `n = len(x)`
     `xj=x[j]`
-    `w=1`
+    `w=1;`
     `a = [k for k in range(n) if k!=j]`
     `for i in a:`
         `w=w*(xj-x[i])`
@@ -55,18 +59,16 @@ Below is Python code which implements the same method (except that it is hopeful
 `x=[1,2,3,4,5,6,7,8]`
 
 `w=compute_weights(x)`
-
-`#Test`
+                                                
 `x0=9.5;`
-
 `y0=lagrange(x0,x,y,w)`
+`print y0`
 
-`print y0``
+***
 
 
 
-
-This scheme only works in the case where the distance between the t_i is uniform
+This scheme only works in the case where the distance between the t_i are uniform
 and unchanging. If that isn't true then the approximation will not be valid.
 It's being called in the UsgsAstroLsSenorModel::getAdjSensorPosVel(...) function
 to approximate position and velocity given a vector of time points, which in turn is called
