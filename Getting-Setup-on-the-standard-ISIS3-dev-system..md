@@ -10,6 +10,7 @@ git clone <your fork of csm>
 git clone <your fork of CSM-CameraModel>
 ```
 2. build a local libcsm 
+
  cd into your clone of `csm` and run:
 
 ```
