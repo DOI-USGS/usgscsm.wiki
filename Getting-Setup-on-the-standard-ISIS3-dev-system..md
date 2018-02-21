@@ -22,3 +22,10 @@ cd into your checkout of CSM-CyCSM
 update the `setup.py` to include the appropriate paths for your locally built libcsm. My example: https://github.com/kberryUSGS/CSM-CyCSM/commit/db9b932daff3b3cf9eabb3fd74ba73e7573fd63f
 
 Then run `python setup.py install`
+
+4. update setup.py for CSM-CameraModel for your locally built libcsm. My example: https://github.com/kberryUSGS/CSM-CameraModel/commit/936b287c3c6186f0df1af679860614fd4c713726
+Then, run  `python setup.py develop` again in CSM-CameraModel
+Then, hopefully `python -c "import usgscam"`
+produces no output for you like it did for me.
+
+At this point, I can open `python` and `import usgscam` without problems, but I can't run pytest. Also, Tyler tested this and had the same errors as before so... please edit / update this doc as needed.
