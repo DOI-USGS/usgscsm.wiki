@@ -31,5 +31,6 @@ Then, run  `python setup.py develop` again in CSM-CameraModel
 Then, hopefully `python -c "import usgscam"`
 produces no output for you like it did for me.
 
-At this point, I can open `python` and `import usgscam` without problems, but I can't run pytest. Also, Tyler tested this and had the same errors as before so... please edit / update this doc as needed.
+5. `conda install pytest`
 
+At this point, I can open `python` and `import usgscam` without problems and run `pytest tests`. The above solution was very much a 'force it to work' solution and not intended to be the correct way to install this.
