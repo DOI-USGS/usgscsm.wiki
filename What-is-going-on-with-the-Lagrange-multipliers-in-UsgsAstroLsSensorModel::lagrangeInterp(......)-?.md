@@ -1,4 +1,7 @@
-Sorry for the Latex code.  This more properly belongs in a jupyter notebook.
+Link to the Jupyter notebook on gist.github.com (which is easier to read):  
+
+[Lagrangian Interpolation](https://gist.github.com/twilson271828/19e078ff3494bacc135f909258b387d9)
+
 
 Given a set of points (t_i, y_i), Lagrangian interpolation computes a polynomial which attempts to approximate the function y(t):
 
