@@ -10,7 +10,7 @@ L_j(t) = \prod_{j\neq i}\frac{t - t_j}{t_i - t_j}
 
 Consider a specific example where t=[1,2,3,4], y =[2,4,6,8] (y = 2t):
 In lagrangeInterp(....) this corresponds to the order=4 case.  Just focus on the numbers
-in the denominator and based upon the vector x that are hard-coded within the function:
+in the denominator and based upon the vector t that are hard-coded within the function:
 
 L_0(t) = \frac{numer(t)}{(1-2)*(1-3)*(1-4)} = \frac{num(t)}{-6}<br>
 L_1(t) = \frac{numer(t)}{(2-1)*(2-3)*(2-4)} = \frac{num(t)}{2}<br>
