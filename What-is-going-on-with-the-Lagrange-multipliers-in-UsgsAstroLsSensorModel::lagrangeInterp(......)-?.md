@@ -72,7 +72,9 @@ This scheme only works in the case where the distance between the t_i are unifor
 and unchanging. If that isn't true then the approximation will not be valid.
 It's being called in the UsgsAstroLsSenorModel::getAdjSensorPosVel(...) function
 to approximate position and velocity given a vector of time points, which in turn is called
-by getSensorVelocity(...), losToECF(...), getSensorPosition(...)
+by getSensorVelocity(...), losToECF(...), getSensorPosition(...).  I think it's probably ok, although
+I would have went with cubic splines myself.  There is also no maximum error calculation happening
+in the code, but that can be easily rectified.
 
 In the code, the t_i are time-points.  t is an a arbitrary time-point, and the uniform
 interval is chopped into pieces of length:  (time-startTime)/dt. 
