@@ -49,49 +49,86 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 * Need a way to deal with filters
 * Distortion model -- nested JSON to include everything needed? 
 
-# Current Framing Camera ISD Keywords
+# Current Framing Camera ISD Keywords and attempted match to linescan
+boresight
+ccd_center
+ephemeris_time ~> REF_DATE_TIME
+focal_length -> FOCAL (?)
+focal_length_epsilon
+ifov
+instrument_id -> SENSOR_ID
+itrans_sample -> ITRANSS
+itrans_line -> ITRANSL
+kappa # rotation/orientation angle of spacecraft
+min_elevation -> MIN_VALID_HT # optional constraint on intersection? 
+max_elevation -> MAX_VALID_HT # optional constraint on intersection? 
+model_name
+nlines -> TOTAL_LINES
+nsamples -> TOTAL_SAMPLES
+odt_x -> OPTICAL_DIST_COEF
+odt_y -> OPTICAL_DIST_COEF
+omega # rotation/orientation angle of spacecraft
+original_half_lines
+original_half_samples
+phi # rotation/orientation angle of spacecraft
+pixel_pitch
+semi_major_axis -> SEMI_MAJOR_AXIS
+semi_minor_axis -> ECCENTRICITY (achieves the same thing)
+spacecraft_name 
+starting_detector_line -> DETECTOR_LINE_ORIGIN
+starting_detector_sample -> DETECTOR_SAMPLE_ORIGIN
+target_name
+transx
+transy
+x_sensor_origin
+y_sensor_origin
+z_sensor_origin
+x_sensor_velocity
+y_sensor_velocity
+z_sensor_velocity
+x_sun_position
+y_sun_position
+z_sun_position
 
-    boresight
-    ccd_center
-    ephemeris_time
-    focal_length
-    focal_length_epsilon
-    ifov
-    instrument_id
-    itrans_line
-    itrans_sample
-    kappa
-    min_elevation
-    max_elevation
-    model_name
-    nlines
-    nsamples
-    odt_x
-    odt_y
-    omega
-    original_half_lines
-    original_half_samples
-    phi
-    pixel_pitch
-    semi_major_axis
-    semi_minor_axis
-    spacecraft_name
-    starting_detector_line
-    starting_detector_sample
-    target_name
-    transx
-    transy
-    x_sensor_origin
-    y_sensor_origin
-    z_sensor_origin
-    x_sensor_velocity
-    y_sensor_velocity
-    z_sensor_velocity
-    x_sun_position
-    y_sun_position
-    z_sun_position
+(sensor and sun position are centered on the target?)
 
-# Current Line scan keywords
+    
+# Current Line scan ISD keywords that didn't easily match to framing camera keywords
+
+```
+SENSOR_TYPE
+   PLATFORM # flag to idicate if there's a platform or not 
+   ABERR # flag to indicate if we should apply the light time correction or not.
+   ATMREF # defined in the ISD, but not used in the plugin or sensor model -> propose elimination or optional
+   INT_TIME # does socetset expect int_time? This is the line rate from the detector map. 
+   STARTING_EPHEMERIS_TIME
+   CENTER_EPHEMERIS_TIME
+   DETECTOR_SAMPLE_SUMMING
+   IKCODE
+   ISIS_Z_DIRECTION # consider removing this? Maybe we can caluclate this from something else? 
+   STARTING_SAMPLE
+   DETECTOR_LINE_OFFSET
+   MOUNTING_ANGLES # Some rotation angle (sensor <-> spacecraft) 
+   DT_EPHEM # The diffence in time between each ephemeris point in time.  
+   T0_EPHEM # First ephemeris time - center ephemeris time -> consider proposing to eliminate since can calc form other keywords? 
+   DT_QUAT #
+   T0_QUAT #
+   NUMBER_OF_EPHEM # why do we need this? 
+   NUMBER_OF_QUATERNIONS # why do we need this? 	
+   EPHEM_PTS # (x,y,z) of sensor 
+   EPHEM_RATES # Ephemeris position in meters / second - (v_x, v_y, v_z) of sensor 
+   QUATERNIONS # they apply the rotation using the quaternions 
+   TRI_PARAMETERS # array of 18 values, 14 are 0, 15 is the focal length, last is 0. Weird. 
+                  # other instruments may have other values
+
+   // Everything below here is optional
+   REFERENCE_HEIGHT
+   IMAGE_ID
+   PLATFORM_ID # is this the spacecraft name? 
+   TRAJ_ID
+   COLL_ID
+```
+# Line scan state keywords
 
 ```
    STA_SENSOR_MODEL_NAME
