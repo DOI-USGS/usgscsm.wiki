@@ -89,6 +89,7 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 
 # Current Line scan keywords
 
+```
    STA_SENSOR_MODEL_NAME
    STA_IMAGE_IDENTIFIER
    STA_SENSOR_TYPE
@@ -142,6 +143,7 @@ Note that "adapted from _param_" references MdisSensorModel member names.
    STA_HALF_TIME
    STA_COVARIANCE
    STA_IMAGE_FLIP_FLAG
+```
 
 # Questions
 
