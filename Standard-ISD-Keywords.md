@@ -45,6 +45,103 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | SENSOR_PHI | radians | Phi rotation |
 | SENSOR_KAPPA | radians | Kappa rotation |
 
+# Current Framing Camera ISD Keywords
+
+    boresight
+    ccd_center
+    ephemeris_time
+    focal_length
+    focal_length_epsilon
+    ifov
+    instrument_id
+    itrans_line
+    itrans_sample
+    kappa
+    min_elevation
+    max_elevation
+    model_name
+    nlines
+    nsamples
+    odt_x
+    odt_y
+    omega
+    original_half_lines
+    original_half_samples
+    phi
+    pixel_pitch
+    semi_major_axis
+    semi_minor_axis
+    spacecraft_name
+    starting_detector_line
+    starting_detector_sample
+    target_name
+    transx
+    transy
+    x_sensor_origin
+    y_sensor_origin
+    z_sensor_origin
+    x_sensor_velocity
+    y_sensor_velocity
+    z_sensor_velocity
+    x_sun_position
+    y_sun_position
+    z_sun_position
+
+# Current Line scan keywords
+
+   STA_SENSOR_MODEL_NAME
+   STA_IMAGE_IDENTIFIER
+   STA_SENSOR_TYPE
+   STA_TOTAL_LINES
+   STA_TOTAL_SAMPLES
+   STA_OFFSET_LINES
+   STA_OFFSET_SAMPLES
+   STA_PLATFORM_FLAG
+   STA_ABERR_FLAG
+   STA_ATMREF_FLAG
+   STA_INT_TIME
+   STA_STARTING_EPHEMERIS_TIME
+   STA_CENTER_EPHEMERIS_TIME
+   STA_DETECTOR_SAMPLE_SUMMING
+   STA_STARTING_SAMPLE
+   STA_IK_CODE
+   STA_FOCAL
+   STA_ISIS_Z_DIRECTION
+   STA_OPTICAL_DIST_COEF
+   STA_I_TRANS_S
+   STA_I_TRANS_L
+   STA_DETECTOR_SAMPLE_ORIGIN
+   STA_DETECTOR_LINE_ORIGIN
+   STA_DETECTOR_LINE_OFFSET
+   STA_MOUNTING_MATRIX
+   STA_SEMI_MAJOR_AXIS
+   STA_SEMI_MINOR_AXIS
+   STA_REFERENCE_DATE_AND_TIME
+   STA_PLATFORM_IDENTIFIER
+   STA_SENSOR_IDENTIFIER
+   STA_TRAJECTORY_IDENTIFIER
+   STA_COLLECTION_IDENTIFIER
+   STA_REF_ELEVATION
+   STA_MIN_ELEVATION
+   STA_MAX_ELEVATION
+   STA_DT_EPHEM
+   STA_T0_EPHEM
+   STA_DT_QUAT
+   STA_T0_QUAT
+   STA_NUM_EPHEM
+   STA_NUM_QUATERNIONS
+   STA_EPHEM_PTS
+   STA_EPHEM_RATES
+   STA_QUATERNIONS
+   STA_PARAMETER_VALS
+   STA_PARAMETER_TYPE
+   STA_REFERENCE_POINT_XYZ
+   STA_GSD
+   STA_FLYING_HEIGHT
+   STA_HALF_SWATH
+   STA_HALF_TIME
+   STA_COVARIANCE
+   STA_IMAGE_FLIP_FLAG
 
 # Questions
 
@@ -69,7 +166,7 @@ Note that "adapted from _param_" references MdisSensorModel member names.
       * ISD_SENSOR_TYPE
 
 
-# Example Keywords From Existing CSM's
+# Example Keywords From Existing CSM's (Old?) 
 Below are examples of keywords used in 4 different files: the Pinhole Sensor Model and its plugin, and the Line Scanner Sensor Model and its plugin.
 
 The number of parameters used vary and the actual names of the parameters are often different for the same information. For example: **ISD_NUMBER_OF_LINES** -> **TOTAL_LINES**. Same data, different keyword.
