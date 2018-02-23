@@ -45,6 +45,10 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | SENSOR_PHI | radians | Phi rotation |
 | SENSOR_KAPPA | radians | Kappa rotation |
 
+# Comments
+* Need a way to deal with filters
+* Distortion model -- nested JSON to include everything needed? 
+
 # Current Framing Camera ISD Keywords
 
     boresight
