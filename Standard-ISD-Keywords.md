@@ -49,11 +49,11 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 * Need a way to deal with filters
 * Distortion model -- nested JSON to include everything needed? 
 
-# Current Framing Camera ISD Keywords and attempted match to linescan
+# Framing Camera ISD Keywords and attempted match to Linescan
 
 | Framing Camera keyword  | Corresponding Line Scanner keyword | 
 | --- | --- |
-| boresight | N/A ? | 
+| boresight | ? | 
 | ccd_center | ? |
 | ephemeris_time | REF_DATE_TIME |
 | focal_length | FOCAL |
@@ -92,32 +92,30 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | x_sun_position | ? |
 | y_sun_position | ? |
 | z_sun_position | ? |
-
-(sensor and sun position are centered on the target?)
-```
     
-# Current Line scan ISD keywords that didn't easily match to framing camera keywords
+# Linescan ISD keywords that didn't match framing camera keywords
 
-```
-SENSOR_TYPE
-   PLATFORM # flag to idicate if there's a platform or not 
-   ABERR # flag to indicate if we should apply the light time correction or not.
-   ATMREF # defined in the ISD, but not used in the plugin or sensor model -> propose elimination or optional
-   INT_TIME # does socetset expect int_time? This is the line rate from the detector map. 
-   STARTING_EPHEMERIS_TIME
-   CENTER_EPHEMERIS_TIME
-   DETECTOR_SAMPLE_SUMMING
-   IKCODE
-   ISIS_Z_DIRECTION # consider removing this? Maybe we can caluclate this from something else? 
-   STARTING_SAMPLE
-   DETECTOR_LINE_OFFSET
-   MOUNTING_ANGLES # Some rotation angle (sensor <-> spacecraft) 
-   DT_EPHEM # The diffence in time between each ephemeris point in time.  
-   T0_EPHEM # First ephemeris time - center ephemeris time -> consider proposing to eliminate since can calc form other keywords? 
-   DT_QUAT #
-   T0_QUAT #
-   NUMBER_OF_EPHEM # why do we need this? 
-   NUMBER_OF_QUATERNIONS # why do we need this? 	
+| Camera keyword  | Description | 
+| --- | --- |
+| SENSOR_TYPE |  ? | 
+| PLATFORM | flag to indicate if there's a platform or not |
+| ABERR | flag to indicate if we should apply the light time correction or not |
+| ATMREF | defined in the ISD, but not used in the plugin or sensor model |
+| INT_TIME | the line rate from the detector map | 
+| STARTING_EPHEMERIS_TIME | |
+| CENTER_EPHEMERIS_TIME | |
+| DETECTOR_SAMPLE_SUMMING | |
+| IKCODE | why do we need this? |
+| ISIS_Z_DIRECTION | why do we need this | 
+| STARTING_SAMPLE | |
+| DETECTOR_LINE_OFFSET | |
+| MOUNTING_ANGLES | Rotation angle (sensor <-> spacecraft) | 
+| DT_EPHEM | The difference in time between each ephemeris point in time. | 
+| T0_EPHEM | First ephemeris time - center ephemeris time (why does this need to be its own keyword? |
+| DT_QUAT | |
+| T0_QUAT | |
+| NUMBER_OF_EPHEM | why do we need this? | 
+| NUMBER_OF_QUATERNIONS | why do we need this? |
    EPHEM_PTS # (x,y,z) of sensor 
    EPHEM_RATES # Ephemeris position in meters / second - (v_x, v_y, v_z) of sensor 
    QUATERNIONS # they apply the rotation using the quaternions 
