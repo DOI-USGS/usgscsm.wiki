@@ -67,33 +67,31 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | max_elevation | MAX_VALID_HT | # optional constraint on intersection? 
 | model_name | ? | 
 | nlines | TOTAL_LINES |
-
-```
-nsamples -> TOTAL_SAMPLES
-odt_x -> OPTICAL_DIST_COEF
-odt_y -> OPTICAL_DIST_COEF
-omega # rotation/orientation angle of spacecraft
-original_half_lines
-original_half_samples
-phi # rotation/orientation angle of spacecraft
-pixel_pitch
-semi_major_axis -> SEMI_MAJOR_AXIS
-semi_minor_axis -> ECCENTRICITY (achieves the same thing)
-spacecraft_name 
-starting_detector_line -> DETECTOR_LINE_ORIGIN
-starting_detector_sample -> DETECTOR_SAMPLE_ORIGIN
-target_name
-transx
-transy
-x_sensor_origin
-y_sensor_origin
-z_sensor_origin
-x_sensor_velocity
-y_sensor_velocity
-z_sensor_velocity
-x_sun_position
-y_sun_position
-z_sun_position
+| nsamples | TOTAL_SAMPLES |
+| odt_x | OPTICAL_DIST_COEF |
+| odt_y | OPTICAL_DIST_COEF |
+| omega | (uses quaternions) | # rotation/orientation angle of spacecraft
+| original_half_lines | ? | 
+| original_half_samples | ? | 
+| phi | (uses quaternions) | # rotation/orientation angle of spacecraft
+| pixel_pitch | ? | 
+| semi_major_axis | SEMI_MAJOR_AXIS |
+| semi_minor_axis | ECCENTRICITY (achieves the same thing) |
+| spacecraft_name | ? |  
+| starting_detector_line | DETECTOR_LINE_ORIGIN |
+| starting_detector_sample | DETECTOR_SAMPLE_ORIGIN |
+| target_name | ? | 
+| transx | ? | 
+| transy | ? |
+| x_sensor_origin | ? |
+| y_sensor_origin | ? |
+| z_sensor_origin | ? |
+| x_sensor_velocity | ? |
+| y_sensor_velocity | ? |
+| z_sensor_velocity | ? |
+| x_sun_position | ? |
+| y_sun_position | ? |
+| z_sun_position | ? |
 
 (sensor and sun position are centered on the target?)
 ```
