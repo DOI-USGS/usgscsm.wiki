@@ -52,20 +52,21 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 # Current Framing Camera ISD Keywords and attempted match to linescan
 
 ```
-boresight
-ccd_center
-ephemeris_time ~> REF_DATE_TIME
-focal_length -> FOCAL (?)
-focal_length_epsilon
-ifov
-instrument_id -> SENSOR_ID
-itrans_sample -> ITRANSS
-itrans_line -> ITRANSL
-kappa # rotation/orientation angle of spacecraft
-min_elevation -> MIN_VALID_HT # optional constraint on intersection? 
-max_elevation -> MAX_VALID_HT # optional constraint on intersection? 
-model_name
-nlines -> TOTAL_LINES
+| Framing Camera keyword  | Corresponding Line Scanner keyword | 
+| boresight | N/A ? | 
+| ccd_center | ? |
+| ephemeris_time | REF_DATE_TIME |
+| focal_length | FOCAL |
+| focal_length_epsilon | ? |
+| ifov | ? |
+| instrument_id | SENSOR_ID |
+| itrans_sample | ITRANSS |
+| itrans_line | ITRANSL |
+| kappa | (uses quaternions) | # rotation/orientation angle of spacecraft
+| min_elevation | MIN_VALID_HT | # optional constraint on intersection? 
+| max_elevation | MAX_VALID_HT | # optional constraint on intersection? 
+| model_name | ? | 
+| nlines | TOTAL_LINES |
 nsamples -> TOTAL_SAMPLES
 odt_x -> OPTICAL_DIST_COEF
 odt_y -> OPTICAL_DIST_COEF
