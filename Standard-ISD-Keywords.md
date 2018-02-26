@@ -52,7 +52,7 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 # Current Framing Camera ISD Keywords and attempted match to linescan
 
 | Framing Camera keyword  | Corresponding Line Scanner keyword | 
-| --- | --- | --- | --- |
+| --- | --- |
 | boresight | N/A ? | 
 | ccd_center | ? |
 | ephemeris_time | REF_DATE_TIME |
