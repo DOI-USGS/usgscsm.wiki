@@ -116,19 +116,16 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | T0_QUAT | |
 | NUMBER_OF_EPHEM | why do we need this? | 
 | NUMBER_OF_QUATERNIONS | why do we need this? |
-   EPHEM_PTS # (x,y,z) of sensor 
-   EPHEM_RATES # Ephemeris position in meters / second - (v_x, v_y, v_z) of sensor 
-   QUATERNIONS # they apply the rotation using the quaternions 
-   TRI_PARAMETERS # array of 18 values, 14 are 0, 15 is the focal length, last is 0. Weird. 
-                  # other instruments may have other values
+| EPHEM_PTS | (x,y,z) of sensor |
+| EPHEM_RATES | Ephemeris position in meters / second - (v_x, v_y, v_z) of sensor |
+| QUATERNIONS | this model applies the rotation using the quaternions | 
+| TRI_PARAMETERS | array of 18 values, 14 are 0, 15 is the focal length -- does this have to do with the trifocal tensor? | 
+| REFERENCE_HEIGHT | ? |
+| IMAGE_ID | ? | 
+| PLATFORM_ID | ? |  
+| TRAJ_ID | ? | 
+| COLL_ID | ? |
 
-   // Everything below here is optional
-   REFERENCE_HEIGHT
-   IMAGE_ID
-   PLATFORM_ID # is this the spacecraft name? 
-   TRAJ_ID
-   COLL_ID
-```
 # Line scan state keywords
 
 ```
@@ -185,50 +182,6 @@ Note that "adapted from _param_" references MdisSensorModel member names.
    STA_HALF_TIME
    STA_COVARIANCE
    STA_IMAGE_FLIP_FLAG
-
-   SENSOR_TYPE
-   TOTAL_LINES
-   TOTAL_SAMPLES
-   PLATFORM
-   ABERR
-   ATMREF
-   INT_TIME
-   STARTING_EPHEMERIS_TIME
-   CENTER_EPHEMERIS_TIME
-   DETECTOR_SAMPLE_SUMMING
-   STARTING_SAMPLE
-   IKCODE
-   FOCAL
-   ISIS_Z_DIRECTION
-   OPTICAL_DIST_COEF
-   ITRANSS
-   ITRANSL
-   DETECTOR_SAMPLE_ORIGIN,
-   DETECTOR_LINE_ORIGIN
-   DETECTOR_LINE_OFFSET
-   MOUNTING_ANGLES
-   DT_EPHEM
-   T0_EPHEM
-   DT_QUAT
-   T0_QUAT
-   NUMBER_OF_EPHEM
-   NUMBER_OF_QUATERNIONS
-   EPHEM_PTS
-   EPHEM_RATES
-   QUATERNIONS
-   TRI_PARAMETERS
-   SEMI_MAJOR_AXIS
-   ECCENTRICITY
-   // Everything below here is optional
-   REFERENCE_HEIGHT
-   MIN_VALID_HT
-   MAX_VALID_HT
-   IMAGE_ID
-   SENSOR_ID
-   PLATFORM_ID
-   TRAJ_ID
-   COLL_ID
-   REF_DATE_TIME
 ```
 
 # Questions
