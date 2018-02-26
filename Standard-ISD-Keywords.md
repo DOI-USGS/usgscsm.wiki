@@ -51,8 +51,8 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 
 # Current Framing Camera ISD Keywords and attempted match to linescan
 
-```
 | Framing Camera keyword  | Corresponding Line Scanner keyword | 
+| --- | --- | --- | --- |
 | boresight | N/A ? | 
 | ccd_center | ? |
 | ephemeris_time | REF_DATE_TIME |
@@ -67,6 +67,8 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | max_elevation | MAX_VALID_HT | # optional constraint on intersection? 
 | model_name | ? | 
 | nlines | TOTAL_LINES |
+
+```
 nsamples -> TOTAL_SAMPLES
 odt_x -> OPTICAL_DIST_COEF
 odt_y -> OPTICAL_DIST_COEF
