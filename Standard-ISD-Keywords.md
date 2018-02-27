@@ -32,6 +32,8 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | INSTRUMENT_ID | string | Name of the instrument/sensor | instrument_id | SENSOR_ID | 
 | **OPTICAL_DISTORTION_X | matrix | Undistorted to distorted image plane | adapted from odt_x | odt_x | OPTICAL_DIST_COEFF | 
 | **OPTICAL_DISTORTION_Y | matrix | Undistorted to distorted image plane | adapted from odt_y | odt_y | OPTICAL_DIST_COEFF | 
+
+```
 | SPACECRAFT_NAME | string | Name of the spacecraft | |
 | STARTING_DETECTOR_SAMPLE | pixels | Sample on detector where data starts |
 | STARTING_DETECTOR_LINE | pixels | Line on detector where data starts | |
@@ -44,6 +46,7 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | SENSOR_OMEGA | radians | Omega rotation | Where is origin of rotation? Sensor? Spacecraft?
 | SENSOR_PHI | radians | Phi rotation |
 | SENSOR_KAPPA | radians | Kappa rotation |
+```
 
 # Comments
 * The ones marked with `**` are temporary placeholders and will change. 
