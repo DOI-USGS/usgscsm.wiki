@@ -49,6 +49,43 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 * Need a way to deal with filters
 * Distortion model -- nested JSON to include everything needed? 
 
+# Keywords MdisPlugin Currently Expects in ISD
+
+The table below describes the _current_ keywords that are expected in an ISD that will be used by the MdisPlugin to create an appropriate MdisSensorModel.
+
+| Keyword | Units | Description | Required? |
+| --- | --- | --- | --- |
+| boresight | vector | Boresight x,y,z vector | Yes |
+| ccd_center | pixels | Center of the detector | Yes |
+| ephemeris_time | ? | Ephemeris time of image | Yes |
+| focal_length | mm | Camera focal length | Yes |
+| focal_length_epsilon | mm | Degree of uncertainty related to focal length | No |
+| ifov | degrees | Instantaneous field of view | ? |
+| nlines | pixels | Number of lines in image | Yes |
+| nsamples | pixels | Number of samples in image | Yes |
+| itrans_line | matrix | Transformation matrix from pixels (line) to image plane (y mm) | Yes |
+| itrans_sample | matrix | Transformation matrix from pixels (sample) to image plane (x mm) | Yes |
+| instrument_id | string | Name of the instrument/sensor | Yes |
+| odt_x | matrix | Undistorted to distorted image plane (i.e. distortion model) | No |
+| odt_y | matrix | Undistorted to distorted image plane (i.e. distortion model) | No |
+| original_half_lines | pixels | *???* | No |
+| original_half_samples | pixels | *???* | No |
+| pixel_pitch | mm | Size of a pixel (mm/pixel) | No |
+| semi_major_axis | meters | Target ellipsoid's major axis | Yes |
+| semi_minor_axis | meters | Target ellipsoid's minor axis | No |
+| spacecraft_name | string | Name of the spacecraft | Yes |
+| starting_detector_sample | pixels | Sample on detector where data starts | No |
+| starting_detector_line | pixels | Line on detector where data starts | No |
+| target_name | string | Name of target body | No |
+| transx | matrix | Transformation x coefficients from image plane (mm) to pixel coordinates | Yes |
+| transy | matrix |Transformation y coefficients from image plane (mm) to pixel coordinates | Yes |
+| x_sensor_origin | meters | X location of sensor in body-fixed frame | Yes |
+| y_sensor_origin | meters | Y location of sensor in body-fixed frame | Yes |
+| z_sensor_origin | meters | Z location of sensor in body-fixed frame | Yes |
+| omega | radians | Omega rotation angle (pitch) from sensor to body-fixed frame | Yes |
+| phi | radians | Phi rotation angle (roll) from sensor to body-fixed frame | Yes |
+| kappa | radians | Kappa rotation angle (yaw) from sensor to body-fixed frame | Yes |
+
 # Framing Camera ISD Keywords and attempted match to Linescan
 
 | Framing Camera keyword  | Corresponding Line Scanner keyword | 
