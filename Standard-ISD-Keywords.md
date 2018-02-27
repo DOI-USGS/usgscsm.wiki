@@ -32,20 +32,18 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | INSTRUMENT_ID | string | Name of the instrument/sensor | instrument_id | SENSOR_ID | 
 | **OPTICAL_DISTORTION_X | matrix | Undistorted to distorted image plane | adapted from odt_x | odt_x | OPTICAL_DIST_COEFF | 
 | **OPTICAL_DISTORTION_Y | matrix | Undistorted to distorted image plane | adapted from odt_y | odt_y | OPTICAL_DIST_COEFF | 
-
-```
-| SPACECRAFT_NAME | string | Name of the spacecraft | |
-| STARTING_DETECTOR_SAMPLE | pixels | Sample on detector where data starts |
-| STARTING_DETECTOR_LINE | pixels | Line on detector where data starts | |
-| TARGET_NAME | string | Name of target body | |
-| TRANS_X | matrix | Transformation x coefficients from image plane (mm) to pixel coordinates |
-| TRANS_Y | matrix |Transformation y coefficients from image plane (mm) to pixel coordinates |
-| SENSOR_LOCATION_X | meters | X location of sensor in body-fixed frame | adapted from x_sensor_origin
-| SENSOR_LOCATION_Y | meters | Y location of sensor in body-fixed frame | adapted from y_sensor_origin
-| SENSOR_LOCATION_Z | meters | Z location of sensor in body-fixed frame | adapted from x_sensor_origin
-| SENSOR_OMEGA | radians | Omega rotation | Where is origin of rotation? Sensor? Spacecraft?
-| SENSOR_PHI | radians | Phi rotation |
-| SENSOR_KAPPA | radians | Kappa rotation |
+| SPACECRAFT_NAME | string | Name of the spacecraft | | spacecraft_name | ? | 
+| STARTING_DETECTOR_SAMPLE | pixels | Sample on detector where data starts | starting_detector_sample | DETECTOR_SAMPLE_ORIGIN | 
+| STARTING_DETECTOR_LINE | pixels | Line on detector where data starts | | starting_detector_line | DETECTOR_LINE_ORIGIN |
+| TARGET_NAME | string | Name of target body | | target_name | ? | 
+| TRANS_X | matrix | Transformation x coefficients from image plane (mm) to pixel coordinates | transx | ? | 
+| TRANS_Y | matrix |Transformation y coefficients from image plane (mm) to pixel coordinates | transy | ? | 
+| SENSOR_LOCATION_X | meters | X location of sensor in body-fixed frame | adapted from x_sensor_origin | x_sensor_location | EPHEM_PTS (?) | 
+| SENSOR_LOCATION_Y | meters | Y location of sensor in body-fixed frame | adapted from y_sensor_origin | EPHEM_PTS (?) |
+| SENSOR_LOCATION_Z | meters | Z location of sensor in body-fixed frame | adapted from z_sensor_origin | EPHEM_PTS (?) |
+| **SENSOR_OMEGA | radians | Omega rotation | Where is origin of rotation? Sensor? Spacecraft? | omega | QUATERNIONS | 
+| **SENSOR_PHI | radians | Phi rotation | phi | QUATERNIONS | 
+| **SENSOR_KAPPA | radians | Kappa rotation | kappa | QUATERNIONS | 
 ```
 
 # Comments
