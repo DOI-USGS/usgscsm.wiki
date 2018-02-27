@@ -18,7 +18,7 @@ The table below proposes a standard list of expected ISD keywords to be used by 
 Note that "adapted from _param_" references MdisSensorModel member names.
 
 | Keyword | Units | Description | Notes | associated Framing Camera keyword | associated Linescan keyword | 
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | 
 | BORESIGHT | vector | Boresight x,y,z vector | boresight | ? | 
 | DETECTOR_CENTER | pixels | Center of the detector | adapted from ccd_center | ccd_center | ? |
 | EPHEMERIS_TIME | ? | Ephemeris time of image | | [see NAIF] (ftp://naif.jpl.nasa.gov/pub/naif/misc/toolkit_docs_N0062/Tutorials/pdf/individual_docs/17_time.pdf) | ephemeris_time | REF_DATE_TIME (?) | 
