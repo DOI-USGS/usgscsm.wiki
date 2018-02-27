@@ -45,6 +45,38 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | **SENSOR_PHI | radians | Phi rotation | phi | QUATERNIONS | 
 | **SENSOR_KAPPA | radians | Kappa rotation | kappa | QUATERNIONS | 
 
+# Proposed Existing Keywords To Eliminate 
+
+| Camera keyword  | from | Description | 
+| --- | --- | --- | 
+| SENSOR_TYPE |  ? | 
+| PLATFORM | flag to indicate if there's a platform or not |
+| ABERR | flag to indicate if we should apply the light time correction or not |
+| ATMREF | defined in the ISD, but not used in the plugin or sensor model |
+| INT_TIME | the line rate from the detector map | 
+| STARTING_EPHEMERIS_TIME | |
+| CENTER_EPHEMERIS_TIME | |
+| DETECTOR_SAMPLE_SUMMING | |
+| IKCODE | why do we need this? |
+| ISIS_Z_DIRECTION | why do we need this | 
+| STARTING_SAMPLE | |
+| DETECTOR_LINE_OFFSET | |
+| MOUNTING_ANGLES | Rotation angle (sensor <-> spacecraft) | 
+| DT_EPHEM | The difference in time between each ephemeris point in time. | 
+| T0_EPHEM | First ephemeris time - center ephemeris time (why does this need to be its own keyword? |
+| DT_QUAT | |
+| T0_QUAT | |
+| NUMBER_OF_EPHEM | why do we need this? | 
+| NUMBER_OF_QUATERNIONS | why do we need this? |
+| EPHEM_PTS | (x,y,z) of sensor |
+| EPHEM_RATES | Ephemeris position in meters / second - (v_x, v_y, v_z) of sensor |
+| QUATERNIONS | this model applies the rotation using the quaternions | 
+| TRI_PARAMETERS | array of 18 values, 14 are 0, 15 is the focal length -- does this have to do with the trifocal tensor? | 
+| REFERENCE_HEIGHT | ? |
+| IMAGE_ID | ? | 
+| PLATFORM_ID | ? |  
+| TRAJ_ID | ? | 
+| COLL_ID | ? |
 
 # Comments
 * The ones marked with `**` are temporary placeholders and will change. 
