@@ -17,21 +17,21 @@ The table below proposes a standard list of expected ISD keywords to be used by 
 
 Note that "adapted from _param_" references MdisSensorModel member names.
 
-| Keyword | Units | Description | Notes |
+| Keyword | Units | Description | Notes | associated Framing Camera keyword | associated Linescan keyword | 
 | --- | --- | --- | --- |
-| BORESIGHT | vector | Boresight x,y,z vector | |
-| DETECTOR_CENTER | pixels | Center of the detector | adapted from ccd_center |
-| EPHEMERIS_TIME | ? | Ephemeris time of image | | [see NAIF](ftp://naif.jpl.nasa.gov/pub/naif/misc/toolkit_docs_N0062/Tutorials/pdf/individual_docs/17_time.pdf) |
-| FOCAL_LENGTH | mm | Camera focal length | |
-| FOCAL_LENGTH_EPSILON | mm | Degree of uncertainty related to focal length | |
-| IFOV | degrees | Instantaneous field of view | |
-| IMAGE_LINES | pixels | Number of lines in image | adapted from nlines |
-| IMAGE_SAMPLES | pixels | Number of samples in image | adapted from nsamples |
-| ITRANS_LINE | matrix | Transformation matrix from pixels (line) to image plane (y mm)
-| ITRANS_SAMPLE | matrix | Transformation matrix from pixels (sample) to image plane (x mm)
-| INSTRUMENT_ID | string | Name of the instrument/sensor | |
-| OPTICAL_DISTORTION_X | matrix | Undistorted to distorted image plane | adapted from odt_x |
-| OPTICAL_DISTORTION_Y | matrix | Undistorted to distorted image plane | adapted from odt_y |
+| BORESIGHT | vector | Boresight x,y,z vector | boresight | ? | 
+| DETECTOR_CENTER | pixels | Center of the detector | adapted from ccd_center | ccd_center | ? |
+| EPHEMERIS_TIME | ? | Ephemeris time of image | | [see NAIF] (ftp://naif.jpl.nasa.gov/pub/naif/misc/toolkit_docs_N0062/Tutorials/pdf/individual_docs/17_time.pdf) | ephemeris_time | REF_DATE_TIME (?) | 
+| FOCAL_LENGTH | mm | Camera focal length | focal_length | FOCAL | 
+| FOCAL_LENGTH_EPSILON | mm | Degree of uncertainty related to focal length | focal_length_epsilon | ? | 
+| IFOV | degrees | Instantaneous field of view | | ifov | ? | 
+| IMAGE_LINES | pixels | Number of lines in image | adapted from nlines | nlines | TOTAL_LINES | 
+| IMAGE_SAMPLES | pixels | Number of samples in image | adapted from nsamples | nsamples | TOTAL_SAMPLES | 
+| ITRANS_LINE | matrix | Transformation matrix from pixels (line) to image plane (y mm) | itrans_line | ITRANSL |
+| ITRANS_SAMPLE | matrix | Transformation matrix from pixels (sample) to image plane (x mm) | itrans_sample | ITRANSS |
+| INSTRUMENT_ID | string | Name of the instrument/sensor | instrument_id | SENSOR_ID | 
+| **OPTICAL_DISTORTION_X | matrix | Undistorted to distorted image plane | adapted from odt_x | odt_x | OPTICAL_DIST_COEFF | 
+| **OPTICAL_DISTORTION_Y | matrix | Undistorted to distorted image plane | adapted from odt_y | odt_y | OPTICAL_DIST_COEFF | 
 | SPACECRAFT_NAME | string | Name of the spacecraft | |
 | STARTING_DETECTOR_SAMPLE | pixels | Sample on detector where data starts |
 | STARTING_DETECTOR_LINE | pixels | Line on detector where data starts | |
@@ -46,6 +46,7 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | SENSOR_KAPPA | radians | Kappa rotation |
 
 # Comments
+* The ones marked with `**` are temporary placeholders and will change. 
 * Need a way to deal with filters
 * Distortion model -- nested JSON to include everything needed? 
 
