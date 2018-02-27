@@ -44,7 +44,7 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | **SENSOR_OMEGA | radians | Omega rotation | Where is origin of rotation? Sensor? Spacecraft? | omega | QUATERNIONS | 
 | **SENSOR_PHI | radians | Phi rotation | phi | QUATERNIONS | 
 | **SENSOR_KAPPA | radians | Kappa rotation | kappa | QUATERNIONS | 
-```
+
 
 # Comments
 * The ones marked with `**` are temporary placeholders and will change. 
