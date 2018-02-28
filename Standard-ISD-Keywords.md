@@ -55,7 +55,6 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 * DETECTOR_LINE_OFFSET 
 * EPHEM_RATES (or some other way of representing v_x, v_y, v_z)
 
-
 # Proposed Existing Keywords To Eliminate (rather than consolidate) 
 
 | Camera keyword  | from | Description / Consequences | 
@@ -63,9 +62,9 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | IKCODE | linescanner | Will need to remove the code to select a distortion equation based on IK code from linescanner |
 | ATMREF | linescanner | defined in the ISD, but not used in the plugin or sensor model, so no consequences.|
 | DT_EPHEM | linescanner | The difference in time between each ephemeris point in time. Used as input to lagrangeinterp, can we just calculate this? | 
-| T0_EPHEM | linescanner | First ephemeris time - center ephemeris time (why does this need to be its own keyword? |
-| DT_QUAT | linescanner | |
-| T0_QUAT | linescanner | |
+| T0_EPHEM | linescanner | First ephemeris time - center ephemeris time. Used as input to lagrangeinterp and one other place. Can we just calculate this? |
+| DT_QUAT | linescanner | Time spacing of quaternions. Used as input to lagrangeinterp. Can we just calculate this? |
+| T0_QUAT | linescanner | Used in the same way as above. |
 | NUMBER_OF_EPHEM | linescanner | used as input to lagrangeinterp and on line 127 to set an index. Can we just calculate this?| 
 | NUMBER_OF_QUATERNIONS | linescanner | can we just calculate this? Also used as input to lagrangeinterp & to determine "quaternion order" |
 
