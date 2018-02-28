@@ -45,7 +45,7 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | **SENSOR_PHI | radians | Phi rotation | phi | QUATERNIONS | 
 | **SENSOR_KAPPA | radians | Kappa rotation | kappa | QUATERNIONS | 
 
-# Needs to be added:
+# Needs to be added/fixed:
 
 * INT_TIME (the line rate of the detector map) 
 * DETECTOR_SAMPLE_SUMMING (or some other way to convey summing) 
@@ -54,6 +54,8 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 * STARTING_SAMPLE (Same as above?) 
 * DETECTOR_LINE_OFFSET 
 * EPHEM_RATES (or some other way of representing v_x, v_y, v_z)
+* Change keywords marked `**` above to something nested like: `optical_distortion: list of coeffs; some kind of key into LUT ` and `orientation: { type: quaternion or euler_angle value: array of values as appropriate } `
+
 
 # Proposed Existing Keywords To Eliminate (rather than consolidate) 
 
