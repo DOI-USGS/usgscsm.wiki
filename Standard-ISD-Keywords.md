@@ -57,18 +57,22 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 * Change keywords marked `**` above to something nested like: `optical_distortion: list of coeffs; some kind of key into LUT ` and `orientation: { type: quaternion or euler_angle value: array of values as appropriate } `
 * Some way to deal with filters. 
 
+* Also, these:
+| Camera keyword  | from | Description / Consequences | 
+| NUMBER_OF_EPHEM | linescanner | used as input to lagrangeinterp and on line 127 to set an index. Can we just calculate this?| 
+| NUMBER_OF_QUATERNIONS | linescanner | can we just calculate this? Also used as input to lagrangeinterp & to determine "quaternion order" |
+| DT_EPHEM | linescanner | The difference in time between each ephemeris point in time. Used as input to 
+lagrangeinterp, can we just calculate this? | 
+| T0_EPHEM | linescanner | First ephemeris time - center ephemeris time. Used as input to lagrangeinterp and one other place. Can we just calculate this? |
+| DT_QUAT | linescanner | Time spacing of quaternions. Used as input to lagrangeinterp. Can we just calculate this? |
+| T0_QUAT | linescanner | Used in the same way as above. |
+
 # Proposed Existing Keywords To Eliminate (rather than consolidate) 
 
 | Camera keyword  | from | Description / Consequences | 
 | --- | --- | --- | 
 | IKCODE | linescanner | Will need to remove the code to select a distortion equation based on IK code from linescanner. I think this could be handled elsewhere / differently / better than case statements in the code. |
 | ATMREF | linescanner | defined in the ISD, but not used in the plugin or sensor model, so no consequences.|
-| DT_EPHEM | linescanner | The difference in time between each ephemeris point in time. Used as input to lagrangeinterp, can we just calculate this? | 
-| T0_EPHEM | linescanner | First ephemeris time - center ephemeris time. Used as input to lagrangeinterp and one other place. Can we just calculate this? |
-| DT_QUAT | linescanner | Time spacing of quaternions. Used as input to lagrangeinterp. Can we just calculate this? |
-| T0_QUAT | linescanner | Used in the same way as above. |
-| NUMBER_OF_EPHEM | linescanner | used as input to lagrangeinterp and on line 127 to set an index. Can we just calculate this?| 
-| NUMBER_OF_QUATERNIONS | linescanner | can we just calculate this? Also used as input to lagrangeinterp & to determine "quaternion order" |
 
 # Not sure what to do with these yet
 
