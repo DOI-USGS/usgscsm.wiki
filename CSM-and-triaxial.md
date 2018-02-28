@@ -9,7 +9,7 @@ At Astrogeology, We have **never** tried to base map projections on a triaxial e
 
 The other concern for using a triaxial body is that there is no one formula used to derive the radius of the reference sphere from the triaxial shape (it's not a simple average, usually it's an independent fit to the data). This can be seen in the IAU report (Archinal et al., 2009). Thus if you want to input the triaxial parameters and have the source code use the sphere, you really ought to enter 4 numbers (the original triaxial values **and** the best-fit sphere as generally defined by the IAU report).  Currently we believe it is better to just to set up spherical references for these triaxial bodies.  And if needed, we can separately **create a "global topographic" model that reflects a triaxial shape**. This is how very irregular bodies can also be handled.
 
-REF: Archinal, B. A., M. F. A¦Hearn, E. Bowell, A. Conrad,
+REF: Archinal, B. A., M. F. A'Hearn, E. Bowell, A. Conrad,
            G. J. Consolmagno, R. Courtin, T. Fukushima, D. Hestroffer,
            J. L. Hilton, G. A. Krasinsky, G. Neumann, J. Oberst,
            P. K. Seidelmann, P. Stooke, D. J. Tholen, P. C. Thomas,
