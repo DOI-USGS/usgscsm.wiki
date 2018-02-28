@@ -61,7 +61,7 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 
 | Camera keyword  | from | Description / Consequences | 
 | --- | --- | --- | 
-| IKCODE | linescanner | Will need to remove the code to select a distortion equation based on IK code from linescanner |
+| IKCODE | linescanner | Will need to remove the code to select a distortion equation based on IK code from linescanner. I think this could be handled elsewhere / differently / better than case statements in the code. |
 | ATMREF | linescanner | defined in the ISD, but not used in the plugin or sensor model, so no consequences.|
 | DT_EPHEM | linescanner | The difference in time between each ephemeris point in time. Used as input to lagrangeinterp, can we just calculate this? | 
 | T0_EPHEM | linescanner | First ephemeris time - center ephemeris time. Used as input to lagrangeinterp and one other place. Can we just calculate this? |
@@ -75,11 +75,11 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | Camera keyword  | from | Description / Consequences | 
 | --- | --- | --- | 
 | SENSOR_TYPE |  ? | 
-| ISIS_Z_DIRECTION | linescanner | if we still use this, it should be renamed. it's used in calculating the imaging ray in image space | 
+| ISIS_Z_DIRECTION | linescanner | if we still use this, it should probably be renamed. it's used in calculating the imaging ray in image space | 
 | PLATFORM | linescanner | flag to indicate if there's a platform or not |
 | MOUNTING_ANGLES | linescanner | Rotation angle (sensor <-> spacecraft) | 
 | TRI_PARAMETERS | linesanner | array of 18 values, 14 are 0, 15 is the focal length -- does this have to do with the trifocal tensor? | 
-| REFERENCE_HEIGHT | linescanner | ? |
+| REFERENCE_HEIGHT | linescanner | reference height is used inside the CSM for determining the intersection of the look vector with the ellipsoid in body fixed coords |
 | IMAGE_ID | linescanner | ? | 
 | PLATFORM_ID | linescanner | ? |  
 | TRAJ_ID | linescanner | ? | 
