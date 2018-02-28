@@ -54,9 +54,10 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 * STARTING_SAMPLE (Same as above?) 
 * DETECTOR_LINE_OFFSET 
 * EPHEM_RATES (or some other way of representing v_x, v_y, v_z)
+
 * Change keywords marked `**` above to something nested like: `optical_distortion: list of coeffs; some kind of key into LUT ` and `orientation: { type: quaternion or euler_angle value: array of values as appropriate } `
 * Some way to deal with filters. 
-
+* LINE_SUMMING and SAMPLE_SUMMING
 * Also, these:
 
 | Camera keyword  | from | Description / Consequences | 
