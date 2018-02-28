@@ -75,18 +75,14 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | --- | --- | --- | 
 | SENSOR_TYPE |  ? | 
 | ISIS_Z_DIRECTION | linescanner | if we still use this, it should be renamed. it's used in calculating the imaging ray in image space | 
-| PLATFORM | flag to indicate if there's a platform or not |
-| MOUNTING_ANGLES | Rotation angle (sensor <-> spacecraft) | 
-
-| EPHEM_PTS | (x,y,z) of sensor |
-| EPHEM_RATES | Ephemeris position in meters / second - (v_x, v_y, v_z) of sensor |
-| QUATERNIONS | this model applies the rotation using the quaternions | 
-| TRI_PARAMETERS | array of 18 values, 14 are 0, 15 is the focal length -- does this have to do with the trifocal tensor? | 
-| REFERENCE_HEIGHT | ? |
-| IMAGE_ID | ? | 
-| PLATFORM_ID | ? |  
-| TRAJ_ID | ? | 
-| COLL_ID | ? |
+| PLATFORM | linescanner | flag to indicate if there's a platform or not |
+| MOUNTING_ANGLES | linescanner | Rotation angle (sensor <-> spacecraft) | 
+| TRI_PARAMETERS | linesanner | array of 18 values, 14 are 0, 15 is the focal length -- does this have to do with the trifocal tensor? | 
+| REFERENCE_HEIGHT | linescanner | ? |
+| IMAGE_ID | linescanner | ? | 
+| PLATFORM_ID | linescanner | ? |  
+| TRAJ_ID | linescanner | ? | 
+| COLL_ID | linescanner | ? |
 
 # Comments
 * The ones marked with `**` are temporary placeholders and will change. 
