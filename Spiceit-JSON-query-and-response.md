@@ -1,3 +1,5 @@
+It's pretty simple:
+
 `Spiceit Server Request:`
 `{`
               `"cknadir": true/false,`
