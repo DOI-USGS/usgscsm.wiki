@@ -53,43 +53,31 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 * CENTER_EPHEMERIS_TIME vs. STARTING_EPHEMERIS_TIME (clarify in above table which EPHEMERIS_TIME is)
 * STARTING_SAMPLE (Same as above?) 
 * DETECTOR_LINE_OFFSET 
+* EPHEM_RATES (or some other way of representing v_x, v_y, v_z)
 
 
-# Proposed Existing Keywords To Eliminate 
+# Proposed Existing Keywords To Eliminate (rather than consolidate) 
 
 | Camera keyword  | from | Description / Consequences | 
 | --- | --- | --- | 
 | IKCODE | linescanner | Will need to remove the code to select a distortion equation based on IK code from linescanner |
 | ATMREF | linescanner | defined in the ISD, but not used in the plugin or sensor model, so no consequences.|
-| ISIS_Z_DIRECTION | linescanner | if we still use this, it should be renamed. it's used in calculating the imaging ray in image space | 
-
-| DT_EPHEM | The difference in time between each ephemeris point in time. | 
-| T0_EPHEM | First ephemeris time - center ephemeris time (why does this need to be its own keyword? |
-| DT_QUAT | |
-| T0_QUAT | |
+| DT_EPHEM | linescanner | The difference in time between each ephemeris point in time. Used as input to lagrangeinterp, can we just calculate this? | 
+| T0_EPHEM | linescanner | First ephemeris time - center ephemeris time (why does this need to be its own keyword? |
+| DT_QUAT | linescanner | |
+| T0_QUAT | linescanner | |
 | NUMBER_OF_EPHEM | linescanner | used as input to lagrangeinterp and on line 127 to set an index. Can we just calculate this?| 
-| NUMBER_OF_QUATERNIONS | can we just calculate this? Also used as input to lagrangeinterp & to determine "quaternion order" |
-| EPHEM_PTS | (x,y,z) of sensor | 
-| EPHEM_RATES | Ephemeris position in meters / second - (v_x, v_y, v_z) of sensor |
-| QUATERNIONS | this model applies the rotation using the quaternions | 
+| NUMBER_OF_QUATERNIONS | linescanner | can we just calculate this? Also used as input to lagrangeinterp & to determine "quaternion order" |
 
 # Not sure what to do with these yet
 
 | Camera keyword  | from | Description / Consequences | 
 | --- | --- | --- | 
 | SENSOR_TYPE |  ? | 
+| ISIS_Z_DIRECTION | linescanner | if we still use this, it should be renamed. it's used in calculating the imaging ray in image space | 
 | PLATFORM | flag to indicate if there's a platform or not |
-
-
-| STARTING_SAMPLE | |
-| DETECTOR_LINE_OFFSET | |
 | MOUNTING_ANGLES | Rotation angle (sensor <-> spacecraft) | 
-| DT_EPHEM | The difference in time between each ephemeris point in time. | 
-| T0_EPHEM | First ephemeris time - center ephemeris time (why does this need to be its own keyword? |
-| DT_QUAT | |
-| T0_QUAT | |
-| NUMBER_OF_EPHEM | why do we need this? | 
-| NUMBER_OF_QUATERNIONS | why do we need this? |
+
 | EPHEM_PTS | (x,y,z) of sensor |
 | EPHEM_RATES | Ephemeris position in meters / second - (v_x, v_y, v_z) of sensor |
 | QUATERNIONS | this model applies the rotation using the quaternions | 
