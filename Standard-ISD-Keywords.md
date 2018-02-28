@@ -20,7 +20,7 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | Keyword | Units | Description | Notes | associated Framing Camera keyword | associated Linescan keyword | 
 | --- | --- | --- | --- | --- | --- | 
 | BORESIGHT | vector | Boresight x,y,z vector | boresight | ? | 
-| DETECTOR_CENTER | pixels | Center of the detector | adapted from ccd_center | ccd_center | ? |
+| DETECTOR_CENTER | pixels | Center of the detector | adapted from ccd_center | ccd_center | DETECTOR_SAMPLE_ORIGIN/DETECTOR_LINE_ORIGIN |
 | EPHEMERIS_TIME | ? | Ephemeris time of image | | [see NAIF](ftp://naif.jpl.nasa.gov/pub/naif/misc/toolkit_docs_N0062/Tutorials/pdf/individual_docs/17_time.pdf) | ephemeris_time | REF_DATE_TIME (?) | 
 | FOCAL_LENGTH | mm | Camera focal length | focal_length | FOCAL | 
 | FOCAL_LENGTH_EPSILON | mm | Degree of uncertainty related to focal length | focal_length_epsilon | ? | 
