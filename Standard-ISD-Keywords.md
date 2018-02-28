@@ -58,7 +58,9 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 * Some way to deal with filters. 
 
 * Also, these:
+
 | Camera keyword  | from | Description / Consequences | 
+| --- | --- | --- |
 | NUMBER_OF_EPHEM | linescanner | used as input to lagrangeinterp and on line 127 to set an index. Can we just calculate this?| 
 | NUMBER_OF_QUATERNIONS | linescanner | can we just calculate this? Also used as input to lagrangeinterp & to determine "quaternion order" |
 | DT_EPHEM | linescanner | The difference in time between each ephemeris point in time. Used as input to 
@@ -66,6 +68,8 @@ lagrangeinterp, can we just calculate this? |
 | T0_EPHEM | linescanner | First ephemeris time - center ephemeris time. Used as input to lagrangeinterp and one other place. Can we just calculate this? |
 | DT_QUAT | linescanner | Time spacing of quaternions. Used as input to lagrangeinterp. Can we just calculate this? |
 | T0_QUAT | linescanner | Used in the same way as above. |
+| REFERENCE_HEIGHT | linescanner | reference height is used inside the CSM for determining the intersection of the look vector with the ellipsoid in body fixed coords |
+
 
 # Proposed Existing Keywords To Eliminate (rather than consolidate) 
 
@@ -83,7 +87,6 @@ lagrangeinterp, can we just calculate this? |
 | PLATFORM | linescanner | flag to indicate if there's a platform or not |
 | MOUNTING_ANGLES | linescanner | Rotation angle (sensor <-> spacecraft) | 
 | TRI_PARAMETERS | linesanner | array of 18 values, 14 are 0, 15 is the focal length -- does this have to do with the trifocal tensor? | 
-| REFERENCE_HEIGHT | linescanner | reference height is used inside the CSM for determining the intersection of the look vector with the ellipsoid in body fixed coords |
 | IMAGE_ID | linescanner | ? | 
 | PLATFORM_ID | linescanner | ? |  
 | TRAJ_ID | linescanner | ? | 
