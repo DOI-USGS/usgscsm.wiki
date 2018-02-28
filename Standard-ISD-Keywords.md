@@ -55,7 +55,7 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 * DETECTOR_LINE_OFFSET 
 * EPHEM_RATES (or some other way of representing v_x, v_y, v_z)
 * Change keywords marked `**` above to something nested like: `optical_distortion: list of coeffs; some kind of key into LUT ` and `orientation: { type: quaternion or euler_angle value: array of values as appropriate } `
-
+* Some way to deal with filters. 
 
 # Proposed Existing Keywords To Eliminate (rather than consolidate) 
 
@@ -84,11 +84,6 @@ Note that "adapted from _param_" references MdisSensorModel member names.
 | PLATFORM_ID | linescanner | ? |  
 | TRAJ_ID | linescanner | ? | 
 | COLL_ID | linescanner | ? |
-
-# Comments
-* The ones marked with `**` are temporary placeholders and will change. 
-* Need a way to deal with filters
-* Distortion model -- nested JSON to include everything needed? 
 
 # Keywords MdisPlugin Currently Expects in ISD
 
