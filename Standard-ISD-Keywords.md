@@ -83,14 +83,14 @@ lagrangeinterp, can we just calculate this? |
 
 | Camera keyword  | from | Description / Consequences | 
 | --- | --- | --- | 
-| SENSOR_TYPE |  ? | 
-| ISIS_Z_DIRECTION | linescanner | if we still use this, it should probably be renamed. it's used in calculating the imaging ray in image space | 
-| PLATFORM | linescanner | flag to indicate if there's a platform or not |
+| SENSOR_TYPE |  Name of the sensor (ie. USGSAstroLineScanner) | 
+| ISIS_Z_DIRECTION | linescanner | The Z-Direction of the focal plane | 
+| PLATFORM | linescanner | flag to indicate if there's a platform or not, we can probably omit this |
 | MOUNTING_ANGLES | linescanner | Rotation angle (sensor <-> spacecraft) | 
-| TRI_PARAMETERS | linesanner | array of 18 values, 14 are 0, 15 is the focal length -- does this have to do with the trifocal tensor? | 
+| TRI_PARAMETERS | linescanner | array of 18 values, 14 are 0, 15 is the focal length -- does this have to do with the trifocal tensor? (Yes probably and the array is hardcoded for linescanner.  Why? | 
 | IMAGE_ID | linescanner | ? | 
-| PLATFORM_ID | linescanner | ? |  
-| TRAJ_ID | linescanner | ? | 
+| PLATFORM_ID | linescanner | Not used - eliminate this |  
+| TRAJ_ID | linescanner | Not used - eliminate | 
 | COLL_ID | linescanner | ? |
 
 # Keywords MdisPlugin Currently Expects in ISD
