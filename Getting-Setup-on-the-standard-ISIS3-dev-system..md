@@ -11,7 +11,7 @@ git clone <your fork of CSM-CameraModel>
 ```
 ## build a local libcsm 
 
- cd into your clone of `csm` and run:
+ cd into your clone of `csm` and run the following, be sure to replace the path to your environment:
 
 ```
 make -f Makefile.linux64 all install clean INSTDIR=/path/to/your/conda/environment
