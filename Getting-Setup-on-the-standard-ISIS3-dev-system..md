@@ -1,5 +1,5 @@
-0. Switch to using bash 
-1. Setting up the anaconda environment, forking, and cloning all forks: 
+## Switch to using bash 
+## Setting up the anaconda environment, forking, and cloning all forks: 
 ```
 conda create -n CSM 
 source activate CSM
@@ -9,27 +9,34 @@ git clone <your fork of CSM-CyCSM>
 git clone <your fork of csm>
 git clone <your fork of CSM-CameraModel>
 ```
-2. build a local libcsm 
+## build a local libcsm 
 
  cd into your clone of `csm` and run:
 
 ```
 make -f Makefile.linux64 all install clean INSTDIR=/path/to/your/conda/environment
 ```
-(or the `INSTDIR` of your choice) 
+(By setting the `INSTDIR` to your conda environment's directory, the setup.py scripts in CSM-CyCSM and CSM-CmaeraModel will be able to find the libcsm files) 
 
-3. Build cycsm using the locally build libcsm
+## Build cycsm using the locally build libcsm
 cd into your checkout of CSM-CyCSM
 Then run `python setup.py install`
 
-4. Run  `python setup.py develop` again in CSM-CameraModel
-Then, hopefully `python -c "import usgscam"`
-produces no output for you like it did for me.
+## Build usgscam using the locally build libcsm and cycsm
+cd into your checkout of CSM-CameraModel
+Then run `python setup.py develop`
 
-5. `conda install pytest`
+## Try importing usgscam
+Run `python -c "import usgscam"`
+If everything is setup correctly, this should produce no output
 
-At this point, I can open `python` and `import usgscam` without problems and run `pytest tests`. The above solution was very much a 'force it to work' solution and not intended to be the correct way to install this.
+## Run the CSM-CameraModel tests
+Run `conda install pytest`
+In your CSM-CameraModel directory run `pytest tests/`
+All of the tests should pass. If you get undefined symbol errors, then your CSM-CameraModel is not linking against the correct libcsm.
 
-6. `conda install jupyter matplotlib pandas spiceypy gdal pyproj pvl`
+## Testing some SETs
+
+Run `conda install jupyter matplotlib pandas spiceypy gdal pyproj pvl`
 
 Now, running `jupyter notebook` will allow you to play with the notebooks in `CSM-SET`
