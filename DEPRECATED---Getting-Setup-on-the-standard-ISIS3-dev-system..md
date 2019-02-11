@@ -1,3 +1,6 @@
+# DEPRECATED -- SEE README.md
+
+
 ## Switch to using bash 
 ## Setting up the anaconda environment, forking, and cloning all forks: 
 ```
