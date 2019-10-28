@@ -26,7 +26,7 @@ When line scan observations are planned, the spacecraft altitude, velocity, and 
 
 ## When This Is a Big Difference
 
-There are situations in which the ground footprints is not actually continuous. In these cases, the USGSCSM method is superior because it properly models the discontinuous footprint. To account for this, ISIS has a separate program called pixel2map and separate calls in the sensor to generate the true pixel FOVs. Below is a good pair images from the pixel2map documentation that shows what this case looks like. The first image assumes a continuous scan and the second properly models the discontinuous scan.
+Thought rare, there are situations in which the spacecraft altitude, velocity, and exposure duration are not selected to create continuous ground footprints. In these cases, the USGSCSM method is superior because it properly models the discontinuous footprint. To account for this, ISIS has a separate program called pixel2map and separate calls in the sensor to generate the true pixel FOVs. Below is a good pair images from the pixel2map documentation that shows what this case looks like. The first image assumes a continuous scan and the second properly models the discontinuous scan.
 
 ![Smeared continuous projected image](https://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/pixel2map/assets/crismCam2mapEqui.jpg)
 
