@@ -10,7 +10,7 @@ Different fractional lines are mapped to different down-track coordinates in the
 
 ## ISIS
 
-In the ISIS line scan and variable rate line scan sensor models, we do not assume that each line was exposed a single point in time. That means the exterior orientation of the sensor for line 1.2 and line 1.8 are the not same. If the sensor is located at (1200, 239, 2954) for line 1.2, sample 1; then the sensor may be located at (1292, 245, 2960) for line 1.8, sample 1. If you plot the image time vs the line, you will get a linear or piecewise-linear function.
+In the ISIS line scan and variable rate line scan sensor models, we do not assume that each line was exposed at a single point in time. That means the exterior orientation of the sensor for line 1.2 and line 1.8 are the not same. If the sensor is located at (1200, 239, 2954) for line 1.2, sample 1; then the sensor may be located at (1292, 245, 2960) for line 1.8, sample 1. If you plot the image time vs the line, you will get a linear or piecewise-linear function.
 
 Different fractional lines are mapped to the same down-track coordinates in the focal plane. If line 1.2, sample 1 maps to (0.05, 0.1) on the focal plane; then, line 1.8, sample 1 will also map to (0.05, 0.1) on the focal plane.
 
