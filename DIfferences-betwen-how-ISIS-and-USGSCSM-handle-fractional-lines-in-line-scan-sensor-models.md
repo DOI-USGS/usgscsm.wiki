@@ -15,3 +15,7 @@ In the ISIS line scan and variable rate line scan sensor models, we do not assum
 Different fractional lines are mapped to the same down-track coordinates in the focal plane. If line 1.2, sample 1 maps to (0.05, 0.1) on the focal plane; then, line 1.8, sample 1 will also map to (0.05, 0.1) on the focal plane.
 
 ## Image Time vs Image Line
+
+## Why This Is a Small Difference
+
+![](image/isis_v_usgscsm_time.png)
