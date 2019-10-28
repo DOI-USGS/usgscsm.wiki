@@ -19,3 +19,15 @@ Different fractional lines are mapped to the same down-track coordinates in the 
 ![](image/isis_v_usgscsm_time.png)
 
 ## Why This Is a Small Difference
+
+The fundamental difference is with how individual lines can be projected to the ground. In USGSCSM, each line is projected down as the FOV for the full line at a single time. In ISIS, each line is projected down as the FOV for just the center of the line across the full exposure duration of the line. This means in USGSCSM adjacent lines are adjacent footprints and in ISIS adjacent lines are continuations of the same continuous scan.
+
+When line scan observations are planned, the spacecraft altitude, velocity, and exposure duration are carefully controlled so that footprints for adjacent lines are effectively right next to each other on the ground. This results, in both approaches producing nearly the same output.
+
+## When This Is a Big Difference
+
+There are situations in which the ground footprints is not actually continuous. In these cases, the USGSCSM method is superior because it properly models the discontinuous footprint. To account for this, ISIS has a separate program called pixel2map and separate calls in the sensor to generate the true pixel FOVs. Below is a good pair images from the pixel2map documentation that shows what this case looks like. The first image assumes a continuous scan and the second properly models the discontinuous scan.
+
+![Smeared continuous projected image](https://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/pixel2map/assets/crismCam2mapEqui.jpg)
+
+![True discontinuous projected image](https://isis.astrogeology.usgs.gov/Application/presentation/Tabbed/pixel2map/assets/crismPixel2mapEqui.jpg)
