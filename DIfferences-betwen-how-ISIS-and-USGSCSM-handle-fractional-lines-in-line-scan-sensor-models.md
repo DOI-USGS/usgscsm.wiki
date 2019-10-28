@@ -16,6 +16,6 @@ Different fractional lines are mapped to the same down-track coordinates in the 
 
 ## Image Time vs Image Line
 
-## Why This Is a Small Difference
-
 ![](image/isis_v_usgscsm_time.png)
+
+## Why This Is a Small Difference
