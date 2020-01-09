@@ -1,3 +1,5 @@
+Each parameter is defined in UsgsAstroLsSensorModel.cpp in the PARAMETER_NAME definition.
+
 Parameter 0: X Position Adjustment (IT Position Bias)
 
 Parameter 1: Y Position Adjustment (CT Position Bias)
