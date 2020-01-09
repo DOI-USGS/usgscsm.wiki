@@ -28,4 +28,4 @@ Parameter 13: Euler 1 3rd coefficient (Phi Accl)
 
 Parameter 14: Euler 2 3rd coefficient (Kappa Accl)
 ***
-Parameter 15: ?
+Parameter 15: Focla Length Adjustment (Focal Bias)
