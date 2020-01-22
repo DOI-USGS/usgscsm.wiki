@@ -21,7 +21,7 @@ Parameter 5: Radial Velocity Adjustment (Rad Veloctiy Bias)
 
 Parameters 6-14 define adjustments to the sensor's orientation relative to the target body. The adjustment is applied before the a priori rotation from the sensor reference frame to the target body reference frame during the imageToGround process. The inverse of the adjustment is applied after the rotation from the target body reference frame to the sensor reference frame during the groundToImage process.
 
-The adjustment is defined by three Euler angles in radians. The first two angles are scaled by the sensor altitude at the reference point and the third angle is scaled by half of the cross track ground swath. The time dependent adjustments coefficients are also scaled such that the start of the image is 0.0 and the end of the image is 2.0.
+The adjustment is defined by three Euler angles. The time dependent adjustments coefficients are also scaled such that the start of the image is 0.0 and the end of the image is 2.0.
 
 ***
 Parameter 6: Constant Adjustment for 1st Euler Angle (Omega Bias)
@@ -48,3 +48,7 @@ Parameter 15 defines an adjustment to the interior orientation of the sensor.
 
 ***
 Parameter 15: Focal Length Adjustment (Focal Bias)
+
+## Adjustment Scaling
+
+All of the adjustable parameters are scaled such that changing a single parameter by 1 will change the back projected image location of the reference point by about 1 pixel. This makes the uncertainties and adjustments for the sensor parameters similarly scaled to the uncertainties for ground points during the adjustment process.
