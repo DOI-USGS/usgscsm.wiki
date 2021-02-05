@@ -3,13 +3,15 @@ Astrogeology CSM camera models and these stereo models should work in applicatio
 
 CSM code: https://github.com/USGS-Astrogeology/usgscsm
 
+Knoten is an independent testing environment and also maintains a list of current supported instrument in the USGS CSM library: https://github.com/USGS-Astrogeology/knoten
+
 * *_tiff.zip contains the stereo images in TIFF format and also has USGS-finalized output products (DEM and orthophotos) as processed in BAE's Socet SET.
 * *_cubs.zip contains the stereo images in ISIS3 cube format
 
 ***
 
 ## Mars HiRISE (image credits: NASA/JPL/UArizona HiRISE Team/USGS)
-* Triolet test set ([sample Jpeg](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_ESP_011969_1425_browse.jpg), [*_tiff.zip](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_tiff.zip), [*_cubs.zip](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_cubs.zip))
+* Triolet test set ([sample Jpeg](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_ESP_011969_1425_browse.jpg), [*_tiff.zip 3.1GB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_tiff.zip), [*_cubs.zip 1.3GB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_cubs.zip))
 
 ## Mars CTX (image credits: NASA/JPL/MSSS Context Team/USGS)
 * coming
@@ -20,12 +22,24 @@ CSM code: https://github.com/USGS-Astrogeology/usgscsm
 ## the Moon LROC NAC 
 * coming
 
+## the Moon MiniRF 
+* coming
+
+## the Moon Kaguya 
+* coming
+
 ## Mercury MDIS
+* coming
+
+## Europa Cassini ISS
+* coming
+
+## Galileo SSI
 * coming
 
 ***
 
-All data in the these downloads are within the public domain and optional credit for the data can be assigned to NASA, the individual instrument teams, and for output products to USGS. File downloads: [ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/)
+All data in the these downloads are within the public domain and optional credit for the data can be assigned to NASA or ESA, the individual instrument teams, and for the output products to USGS. File downloads: [ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/)
 
 contact:
 Trent Hare
