@@ -1,9 +1,9 @@
 These stereo-pair set and metadata are for testing camera models within the Astrogeology (USGS) Community Sensor Model (CSM) software. Software applications with support for our CSM includes BAE's Socet GXP, NASA Ames Stereo Pipeline, initial support in ISIS3. While not tested, the use of the
 Astrogeology CSM camera models and these stereo models should work in applications like Harris Corp's Envi, Esri's ArcGIS Pro, Hexagon's ERDAS Imagine, OSGeo's OSSIM.
 
-CSM code: https://github.com/USGS-Astrogeology/usgscsm
+USGS CSM library: https://github.com/USGS-Astrogeology/usgscsm
 
-Knoten is an independent testing environment and also maintains a list of current supported instrument in the USGS CSM library: https://github.com/USGS-Astrogeology/knoten
+Knoten is an independent CSM Python-based testing environment and also maintains a list of current supported instrument in the USGS CSM library: https://github.com/USGS-Astrogeology/knoten
 
 * *_tiff.zip contains the stereo images in TIFF format and also has USGS-finalized output products (DEM and orthophotos) as processed in BAE's Socet SET.
 * *_cubs.zip contains the stereo images in ISIS3 cube format
