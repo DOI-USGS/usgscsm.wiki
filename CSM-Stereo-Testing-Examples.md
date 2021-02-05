@@ -15,7 +15,7 @@ Knoten is an independent CSM Python-based testing environment and also maintains
 ## Mars CTX (image credits: NASA/JPL/MSSS Context Team/USGS)
 * coming
 
-## Mars HRSC (image credits: ESA/DLR (HRSC Team))
+## Mars HRSC (image credits: ESA/DLR/HRSC Team)
 * coming
 
 ## the Moon LROC NAC 
