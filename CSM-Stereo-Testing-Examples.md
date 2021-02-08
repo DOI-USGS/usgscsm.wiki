@@ -5,12 +5,13 @@ These stereo-pair image sets and metadata are for testing camera models within t
 **Knoten** is an independent CSM Python-based testing environment and also maintains a list of current supported instrument in the USGS CSM library: https://github.com/USGS-Astrogeology/knoten
 
 * *_tiff.zip contains the stereo images in TIFF format and also has USGS-finalized output products (DEM and orthophotos) as processed in BAE's Socet SET.
-* *_cubs.zip contains the stereo images in ISIS3 cube format
+* *_cub.zip contains the stereo images in ISIS3 cube format
 
 ***
 
 ## Mars HiRISE (image credits: NASA/JPL/UArizona HiRISE Team/USGS)
-* Triolet test set ([sample Jpeg](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_ESP_011969_1425_browse.jpg), [*_tiff.zip 3.1GB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_tiff.zip), [*_cubs.zip 1.3GB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_cubs.zip))
+* Mars2020 Jezero N test set ([sample Jpeg](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_ESP_037330_1990_browse.jpg), [*_tiff.zip 2.7GB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_IAU_tiff.zip), [*_cub.zip 1.1GB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_IAU_cub.zip))
+* Triolet test set ([sample Jpeg](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_ESP_011969_1425_browse.jpg), [*_tiff.zip 3.1GB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_tiff.zip), [*_cub.zip 1.3GB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_cub.zip))
 
 ## Mars CTX (image credits: NASA/JPL/MSSS Context Team/USGS)
 * coming
