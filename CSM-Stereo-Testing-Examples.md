@@ -14,7 +14,7 @@ These stereo-pair image sets and metadata are for testing camera models within t
 * Triolet test set ([sample Jpeg](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_ESP_011969_1425_browse.jpg), [*_tiff.zip 3.1GB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_tiff.zip), [*_cub.zip 1.3GB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_cub.zip))
 
 ## Mars CTX (image credits: NASA/JPL/MSSS Context Team/USGS)
-* coming
+* Mars2020 NE Syrtis XC (Center) test set ([sample Jpeg](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/CTX/B17_016219_1978_XN_17N282W_browse.jpg), [*_tiff.zip 211MB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/CTX/M2020_NE_Syrtis_XC_tiff.zip), [*_cub.zip 82MB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/CTX/M2020_NE_Syrtis_XC_cub.zip))
 
 ## Mars HRSC (image credits: ESA/DLR/HRSC Team)
 * coming
