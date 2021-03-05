@@ -4,8 +4,8 @@ These stereo-pair image sets and metadata are for testing camera models within t
 
 **Knoten** is an independent CSM Python-based testing environment and also maintains a list of current supported instrument in the USGS CSM library: https://github.com/USGS-Astrogeology/knoten
 
-* *_tiff.zip contains the stereo images in TIFF format and also has USGS-finalized output products (DEM and orthophotos) as processed in BAE's Socet SET.
-* *_cub.zip contains the stereo images in ISIS3 cube format
+* *_tiff.zip contains the stereo images in TIFF format, CSM required Image Support Data (ISD) metadata as *.json files, and also has USGS-finalized output products (DEM and orthophotos) as processed in BAE's Socet SET.
+* *_cub.zip contains the stereo images in ISIS3 cube format and CSM required Image Support Data (ISD) metadata as (*.json files).
 
 ***
 To test these models in Socet GXP see this thread (recommended 4.4.0 or 4.4.2 -- **not 4.4.1**): https://github.com/USGS-Astrogeology/APPL-Tools/wiki/USGSCSM-library-installation-for-SocetGXP
