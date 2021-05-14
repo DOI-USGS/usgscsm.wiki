@@ -22,7 +22,7 @@ To test these models in Socet GXP see this thread (recommended 4.4.0 or 4.4.2 --
 * coming
 
 ## the Moon LROC NAC 
-* coming
+* Manilus LROC test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/LROC_NAC/M1121188383RE_browse.jpg), [*_cub.zip 2GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/LROC_NAC/Manilus_cub.zip))
 
 ## the Moon MiniRF 
 * coming
