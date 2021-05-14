@@ -12,11 +12,11 @@ To test these models in Socet GXP see this thread (recommended 4.4.0 or 4.4.2 --
 ***
 
 ## Mars HiRISE (image credits: NASA/JPL/UArizona HiRISE Team/USGS)
-* Mars2020 Jezero N test set ([sample Jpeg](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_ESP_037330_1990_browse.jpg), [*_tiff.zip 2.7GB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_IAU_tiff.zip), [*_cub.zip 1.1GB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_IAU_cub.zip))
-* Triolet test set ([sample Jpeg](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_ESP_011969_1425_browse.jpg), [*_tiff.zip 3.1GB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_tiff.zip), [*_cub.zip 1.3GB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_cub.zip))
+* Mars2020 Jezero N test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_ESP_037330_1990_browse.jpg), [*_tiff.zip 2.7GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_IAU_tiff.zip), [*_cub.zip 1.1GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_IAU_cub.zip))
+* Triolet test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_ESP_011969_1425_browse.jpg), [*_tiff.zip 3.1GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_tiff.zip), [*_cub.zip 1.3GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_cub.zip))
 
 ## Mars CTX (image credits: NASA/JPL/MSSS Context Team/USGS)
-* Mars2020 NE Syrtis XC (Center) test set ([sample Jpeg](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/CTX/B17_016219_1978_XN_17N282W_browse.jpg), [*_tiff.zip 211MB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/CTX/M2020_NE_Syrtis_XC_tiff.zip), [*_cub.zip 82MB](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/CTX/M2020_NE_Syrtis_XC_cub.zip))
+* Mars2020 NE Syrtis XC (Center) test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/CTX/B17_016219_1978_XN_17N282W_browse.jpg), [*_tiff.zip 211MB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/CTX/M2020_NE_Syrtis_XC_tiff.zip), [*_cub.zip 82MB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/CTX/M2020_NE_Syrtis_XC_cub.zip))
 
 ## Mars HRSC (image credits: ESA/DLR/HRSC Team)
 * coming
@@ -41,7 +41,7 @@ To test these models in Socet GXP see this thread (recommended 4.4.0 or 4.4.2 --
 
 ***
 
-All data in the these downloads are within the public domain and optional credit for the data can be assigned to NASA or ESA, the individual instrument teams, and for the output products to USGS. File downloads: [ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/)
+All data in the these downloads are within the public domain and optional credit for the data can be assigned to NASA or ESA, the individual instrument teams, and for the output products to USGS. File downloads: [https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/)
 
 contact:
 Trent Hare
