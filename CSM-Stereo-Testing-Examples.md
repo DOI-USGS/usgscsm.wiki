@@ -8,7 +8,7 @@ These stereo-pair image sets and metadata are for testing camera models within t
 
 **Knoten** is an independent CSM Python-based testing environment and also maintains a list of current supported instruments in the USGS CSM library: https://github.com/USGS-Astrogeology/knoten
 
-**APPL-Tools** (Astrogeology Planetary Photogrammetry Lab) is an environment with scripts to help prepare images (and other data) for Socet GXP and connect GXP and ASP _pc_align_: https://github.com/USGS-Astrogeology/APPL-Tools
+**APPL-Tools** (Astrogeology Planetary Photogrammetry Lab) is an environment with scripts to help prepare images (and other data) for Socet GXP and connect GXP and ASP's _pc_align_: https://github.com/USGS-Astrogeology/APPL-Tools
 
 ***
 To test these models in Socet GXP see this thread (recommended 4.4.0 or 4.4.2 -- **not 4.4.1**): https://github.com/USGS-Astrogeology/APPL-Tools/wiki/USGSCSM-library-installation-for-SocetGXP
