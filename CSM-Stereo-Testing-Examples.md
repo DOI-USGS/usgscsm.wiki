@@ -1,15 +1,19 @@
 These stereo-pair image sets and metadata are for testing camera models within the Astrogeology (USGS) Community Sensor Model (CSM) software. Software applications with support for our CSM includes [BAE's Socet GXP](https://www.geospatialexploitationproducts.com/content/socet-gxp/), [NASA Ames Stereo Pipeline](https://ti.arc.nasa.gov/tech/asr/groups/intelligent-robotics/ngt/stereo/), and initial support in [Astro's ISIS3](https://github.com/USGS-Astrogeology/ISIS3). While not tested, the use of the Astrogeology CSM camera models and these stereo models may work in applications like Harris Corp's Envi, Esri's ArcGIS Pro, Hexagon's ERDAS Imagine, OSGeo's OSSIM.
 
-**USGS CSM library**: https://github.com/USGS-Astrogeology/usgscsm
+**USGS CSM library (usgscsm)**: https://github.com/USGS-Astrogeology/usgscsm
+**Abstraction Layer for Ephemerides (ALE)**: https://github.com/USGS-Astrogeology/ale
 
-**Knoten** is an independent CSM Python-based testing environment and also maintains a list of current supported instrument in the USGS CSM library: https://github.com/USGS-Astrogeology/knoten
+Reference: Laura, J. R., Mapel, J., & Hare, T., 2020, Planetary Sensor Models Interoperability Using the Community Sensor Model Specification, Earth and Space Science, Vol. 7, Issue 6, DOI: https://doi.org/10.1029/2019EA000713 
 
-* *_tiff.zip contains the stereo images in TIFF format, CSM required Image Support Data (ISD) metadata as .json files, and also has USGS-finalized output products (DEM and orthophotos) as processed in BAE's Socet SET.
-* *_cub.zip contains the stereo images in ISIS3 cube format and CSM required Image Support Data (ISD) metadata as .json files.
+**Knoten** is an independent CSM Python-based testing environment and also maintains a list of current supported instruments in the USGS CSM library: https://github.com/USGS-Astrogeology/knoten
+**APPL-Tools (Astrogeology Planetary Photogrammetry Lab) ** is an environment with helper scripts to prepare images (and other data) for Socet GXP: https://github.com/USGS-Astrogeology/APPL-Tools
 
 ***
 To test these models in Socet GXP see this thread (recommended 4.4.0 or 4.4.2 -- **not 4.4.1**): https://github.com/USGS-Astrogeology/APPL-Tools/wiki/USGSCSM-library-installation-for-SocetGXP
 ***
+
+* *_tiff.zip contains the stereo images in TIFF format, CSM required Image Support Data (ISD) metadata as .json files, and also has USGS-finalized output products (DEM and orthophotos) as processed in BAE's Socet SET.
+* *_cub.zip contains the stereo images in ISIS3 cube format and CSM required Image Support Data (ISD) metadata as .json files.
 
 ## Mars HiRISE (image credits: NASA/JPL/UArizona HiRISE Team/USGS)
 * Mars2020 Jezero N test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_ESP_037330_1990_browse.jpg), [*_tiff.zip 2.7GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_IAU_tiff.zip), [*_cub.zip 1.1GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_IAU_cub.zip))
