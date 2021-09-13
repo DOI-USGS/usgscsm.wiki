@@ -25,7 +25,7 @@ To test these models in Socet GXP see this thread (recommended 4.4.0 or 4.4.2 --
 * Mars2020 NE Syrtis XC (Center) test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/CTX/B17_016219_1978_XN_17N282W_browse.jpg), [*_tiff.zip 211MB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/CTX/M2020_NE_Syrtis_XC_tiff.zip), [*_cub.zip 82MB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/CTX/M2020_NE_Syrtis_XC_cub.zip))
 
 ## Mars HRSC (image credits: ESA/DLR/HRSC Team)
-* coming
+* Gale Crater test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HRSC/h4235_0001_nd2_crop_browse.jpg), [*_cub.zip 51MB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HRSC/Gale_Crater_orbit_h4235_cub.zip))
 
 ## the Moon LROC NAC 
 * Fresh Crater East of Lents test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/LROC_NAC/Fresh_Crater_M1127782730LE_browse.jpg), [*_cub.zip 2.4GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/LROC_NAC/Fresh_Crater_East_of_Lents_cub.zip))
