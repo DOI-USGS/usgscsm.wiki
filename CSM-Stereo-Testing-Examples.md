@@ -32,7 +32,7 @@ To test these models in Socet GXP see this thread (recommended 4.4.0 or 4.4.2 --
 * Manilus test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/LROC_NAC/Manilus_M1121188383RE_browse.jpg), [*_cub.zip 2GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/LROC_NAC/Manilus_cub.zip))
 * Nubium *challenging* test set, ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/LROC_NAC/Nubium_browse.jpg), [*_cub.zip 2GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/LROC_NAC/Nubium_cub.zip))
 
-## the Moon MiniRF 
+## the Moon MiniRF (NASA/APL/IRSO/USGS)
 * King Crater test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/MiniRF/LSZ_01636_1CD_XKU_09N120_S1.8bit_browse.jpg), [*_cub.zip 859MB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/MiniRF/Kingcrater_cub.zip))
 
 ## the Moon Kaguya 
