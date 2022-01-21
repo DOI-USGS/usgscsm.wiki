@@ -27,7 +27,7 @@ To test these models in Socet GXP see this thread (recommended 4.4.0 or 4.4.2 --
 ## Mars HRSC (image credits: ESA/DLR/HRSC Team)
 * Gale Crater test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HRSC/h4235_0001_nd2_crop_browse.jpg), [*_cub.zip 51MB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HRSC/Gale_Crater_orbit_h4235_cub.zip))
 
-## the Moon LROC NAC 
+## the Moon LROC NAC (image credits: NASA/ASU LROC Team/USGS)
 * Fresh Crater East of Lents test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/LROC_NAC/Fresh_Crater_M1127782730LE_browse.jpg), [*_cub.zip 2.4GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/LROC_NAC/Fresh_Crater_East_of_Lents_cub.zip))
 * Manilus test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/LROC_NAC/Manilus_M1121188383RE_browse.jpg), [*_cub.zip 2GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/LROC_NAC/Manilus_cub.zip))
 * Nubium *challenging* test set, ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/LROC_NAC/Nubium_browse.jpg), [*_cub.zip 2GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/LROC_NAC/Nubium_cub.zip))
