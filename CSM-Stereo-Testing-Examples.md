@@ -11,7 +11,7 @@ These stereo-pair image sets and metadata are for testing camera models within t
 **APPL-Tools** (Astrogeology Planetary Photogrammetry Lab) is an environment with scripts to help prepare images (and other data) for Socet GXP and connect GXP and ASP's _pc_align_: https://github.com/AndrewAnnex/APPL-Tools
 
 ***
-To test these models in Socet GXP see this thread (recommended 4.5.x, 4.4.0 or 4.4.2 -- **not 4.4.1**): https://github.com/USGS-Astrogeology/usgscsm/wiki/USGSCSM-library-installation-for-SocetGXP
+To test these models in Socet GXP see this thread (recommended 4.5.x, 4.4.0 or 4.4.2 -- **not 4.4.1**): https://github.com/USGS-Astrogeology/usgscsm/wiki/GXP:-USGSCSM-library-installation-for-Socet-GXP
 ***
 
 * *_tiff.zip contains the stereo images in TIFF format, CSM required Image Support Data (ISD) metadata as .json files, and also has USGS-finalized output products (DEM and orthophotos) as processed in BAE's Socet SET.
