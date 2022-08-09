@@ -18,7 +18,7 @@ To test these models in Socet GXP see this thread (recommended 4.5.x, 4.4.0 or 4
 * *_cub.zip contains the stereo images in ISIS3 cube format and CSM required Image Support Data (ISD) metadata as .json files.
 
 ## Mars HiRISE (image credits: NASA/JPL/UArizona HiRISE Team/USGS)
-* Mars2020 Jezero N test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_ESP_037330_1990_browse.jpg), [*_tiff.zip 2.7GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_IAU_tiff.zip), [*_cub.zip 1.1GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_IAU_cub.zip))
+* Mars2020 Jezero N test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_ESP_037330_1990_browse.jpg), [*_tiff.zip 1.5GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_IAU_tiff.zip), [*_cub.zip 1.1GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Mars2020_Jezero_N_IAU_cub.zip))
 * Triolet test set ([sample Jpeg](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_ESP_011969_1425_browse.jpg), [*_tiff.zip 3.1GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_tiff.zip), [*_cub.zip 1.3GB](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/HiRISE/Triolet_Crater_cub.zip))
 
 ## Mars CTX (image credits: NASA/JPL/MSSS Context Team/USGS)
