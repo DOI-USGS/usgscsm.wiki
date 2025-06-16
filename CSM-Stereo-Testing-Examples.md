@@ -49,7 +49,7 @@ To test these models in Socet GXP see this thread (recommended 4.5.x, 4.4.0 or 4
 
 ***
 
-All data in the these downloads are within the public domain and optional credit for the data can be assigned to NASA or ESA, the individual instrument teams, and for the output products to USGS. File downloads: [https://asc-pds-services.s3.us-west-2.amazonaws.com/pigpen/CSM_stereo_testing_sets/](https://asc-pds-services.s3.us-west-2.amazonaws.com/pigpen/CSM_stereo_testing_sets/)
+All data in the these downloads are within the public domain and optional credit for the data can be assigned to NASA or ESA, the individual instrument teams, and for the output products to USGS.
 
 contact:
 Trent Hare
