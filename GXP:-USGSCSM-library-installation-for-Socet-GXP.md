@@ -1,4 +1,4 @@
-For current recommended usgscsm (release 1.6.0), use DLL build version ([0.1.579 zipped](https://pdsimage2.wr.usgs.gov/pub/pigpen/CSM_stereo_testing_sets/current_usgscsm_buildForGXP/usgscsm0.1.579.zip))
+For current recommended usgscsm (release 1.6.0), use DLL build version ([0.1.579 zipped](https://asc-pds-services.s3.us-west-2.amazonaws.com/pigpen/CSM_stereo_testing_sets/current_usgscsm_buildForGXP/usgscsm0.1.579.zip))
 
 ***
 
